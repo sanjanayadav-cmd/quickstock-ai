@@ -1,14 +1,18 @@
-"""QuickStock AI FastAPI application — Milestone 1 Core API."""
+"""QuickStock AI FastAPI application — Milestones 1 & 2."""
 
 from __future__ import annotations
 
 from contextlib import asynccontextmanager
-from typing import AsyncGenerator
+from typing import Any, AsyncGenerator
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, File, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel, Field
+from sqlalchemy.orm import Session
 
 from app.config import settings
+from app.db import SessionLocal, User, UserRole, get_db, init_db, seed_default_users
+from app.routers.auth import router as auth_router
 from app.schemas import (
     AlertsResponse,
     ExplainResponse,
@@ -16,7 +20,15 @@ from app.schemas import (
     HealthResponse,
     InventoryResponse,
 )
+from app.security import get_current_user, require_roles
+from app.services.backtest import load_cached_backtest
+from app.services.copilot_tools import execute_tool, export_tool_schemas
+from app.services.csv_forecaster import forecast_from_csv_bytes
 from app.services.model_store import ModelStore
+from app.services.monte_carlo import run_monte_carlo
+from app.services.order_simulator import get_recent_orders, simulate_orders
+from app.services.restock_planner import generate_restock_plan
+from app.services.what_if import run_what_if_scenario
 from ml.catalog import CATEGORIES, ITEMS, STORES
 
 model_store = ModelStore()
@@ -24,10 +36,12 @@ model_store = ModelStore()
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI) -> AsyncGenerator[None, None]:
+    init_db()
+    with SessionLocal() as db:
+        seed_default_users(db)
     try:
         model_store.load()
     except FileNotFoundError:
-        # Allow /health to report degraded clearly until `python -m ml.train` runs
         pass
     yield
 
@@ -38,7 +52,7 @@ app = FastAPI(
         "Explainable demand forecasting and smart inventory API for small retailers, "
         "kirana stores, and dark stores in India. Data is SYNTHETIC."
     ),
-    version="0.1.0",
+    version="0.2.0",
     lifespan=lifespan,
 )
 
@@ -49,6 +63,30 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(auth_router)
+
+
+class WhatIfRequest(BaseModel):
+    store_id: str = "STR01"
+    item_id: str = "SKU001"
+    demand_change_pct: float = Field(default=0.0, ge=-80.0, le=200.0)
+    rain_mm: float = Field(default=0.0, ge=0.0, le=100.0)
+    supplier_delay_hours: int = Field(default=0, ge=0, le=72)
+    festival_toggle: bool = False
+    is_promo: bool | None = None
+
+
+class MonteCarloRequest(BaseModel):
+    store_id: str = "STR01"
+    item_id: str = "SKU001"
+    n_sims: int = Field(default=1000, ge=100, le=10000)
+    stock_level: int | None = Field(default=None, ge=0, le=100000)
+
+
+class ToolExecuteRequest(BaseModel):
+    name: str
+    arguments: dict[str, Any] = Field(default_factory=dict)
 
 
 @app.get("/health", response_model=HealthResponse, tags=["system"])
@@ -70,12 +108,21 @@ def health() -> HealthResponse:
 
 
 @app.get("/meta/catalog", tags=["system"])
-def get_catalog() -> dict:
+def get_catalog() -> dict[str, Any]:
     return {
         "data_label": "SYNTHETIC",
         "categories": CATEGORIES,
         "stores": [s.to_dict() for s in STORES],
         "items": [i.to_dict() for i in ITEMS],
+    }
+
+
+@app.get("/meta/metrics", tags=["system"])
+def get_metrics() -> dict[str, Any]:
+    model_store.load()
+    return {
+        "data_label": "SYNTHETIC",
+        "metrics": model_store.metrics,
     }
 
 
@@ -150,3 +197,124 @@ def get_alerts(
         raise HTTPException(status_code=404, detail=str(exc)) from exc
     except FileNotFoundError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
+
+
+# --- Milestone 2: Product Logic Endpoints ---
+
+@app.post("/orders/simulate", tags=["orders"])
+def post_simulate_orders(
+    store_id: str | None = Query(default=None),
+    count: int = Query(default=5, ge=1, le=50),
+    db: Session = Depends(get_db),
+) -> dict[str, Any]:
+    orders = simulate_orders(db=db, model_store=model_store, store_id=store_id, count=count)
+    return {"created_count": len(orders), "orders": orders, "data_label": "SYNTHETIC"}
+
+
+@app.get("/orders/recent", tags=["orders"])
+def list_recent_orders(
+    store_id: str | None = Query(default=None),
+    limit: int = Query(default=20, ge=1, le=100),
+    db: Session = Depends(get_db),
+) -> dict[str, Any]:
+    return get_recent_orders(db=db, store_id=store_id, limit=limit)
+
+
+@app.get("/restock-plan", tags=["product-logic"])
+def get_restock_plan(
+    store_id: str = Query(default="STR01"),
+    budget_inr: float | None = Query(default=None, gt=0),
+    max_items: int = Query(default=25, ge=1, le=60),
+    only_needed: bool = Query(default=False),
+) -> dict[str, Any]:
+    try:
+        return generate_restock_plan(
+            model_store=model_store,
+            store_id=store_id,
+            budget_inr=budget_inr,
+            max_items=max_items,
+            only_needed=only_needed,
+        )
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+
+@app.post("/what-if", tags=["product-logic"])
+def post_what_if(payload: WhatIfRequest) -> dict[str, Any]:
+    try:
+        return run_what_if_scenario(
+            model_store=model_store,
+            store_id=payload.store_id,
+            item_id=payload.item_id,
+            demand_change_pct=payload.demand_change_pct,
+            rain_mm=payload.rain_mm,
+            supplier_delay_hours=payload.supplier_delay_hours,
+            festival_toggle=payload.festival_toggle,
+            is_promo=payload.is_promo,
+        )
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+
+@app.post("/monte-carlo", tags=["product-logic"])
+def post_monte_carlo(payload: MonteCarloRequest) -> dict[str, Any]:
+    try:
+        return run_monte_carlo(
+            model_store=model_store,
+            store_id=payload.store_id,
+            item_id=payload.item_id,
+            n_sims=payload.n_sims,
+            stock_level=payload.stock_level,
+        )
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+
+@app.get("/gut-vs-ai", tags=["product-logic"])
+def get_gut_vs_ai() -> dict[str, Any]:
+    return load_cached_backtest()
+
+
+@app.post("/upload-forecast", tags=["product-logic"])
+async def upload_and_forecast(
+    file: UploadFile = File(...),
+    horizon_days: int = Query(default=7, ge=1, le=30),
+) -> dict[str, Any]:
+    if not file.filename or not file.filename.lower().endswith(".csv"):
+        raise HTTPException(status_code=400, detail="Please upload a .csv file.")
+    raw = await file.read()
+    try:
+        return forecast_from_csv_bytes(raw_bytes=raw, filename=file.filename, horizon_days=horizon_days)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+
+@app.get("/tools/schema", tags=["copilot-tools"])
+def list_tool_schemas() -> dict[str, Any]:
+    schemas = export_tool_schemas(model_store)
+    return {"count": len(schemas), "tools": schemas}
+
+
+@app.post("/tools/execute", tags=["copilot-tools"])
+def run_tool_endpoint(
+    payload: ToolExecuteRequest,
+    _user: User = Depends(get_current_user),
+) -> dict[str, Any]:
+    """Authenticated endpoint for executing registered Copilot tools directly."""
+    try:
+        output = execute_tool(model_store, payload.name, payload.arguments)
+        return {"tool": payload.name, "output": output}
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except TypeError as exc:
+        raise HTTPException(status_code=422, detail=f"Invalid tool arguments: {exc}") from exc
+
+
+@app.get("/admin/status", tags=["auth"])
+def admin_only_status(user: User = Depends(require_roles(UserRole.ADMIN))) -> dict[str, Any]:
+    return {
+        "ok": True,
+        "admin_email": user.email,
+        "models_loaded": model_store.models_loaded,
+        "role": user.role,
+    }

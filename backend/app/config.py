@@ -18,6 +18,15 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
     allowed_origins: str = "http://localhost:3000"
 
+    # Database (SQLite locally, Neon PostgreSQL in production)
+    database_url: str = f"sqlite:///{(BACKEND_DIR / 'quickstock.db').as_posix()}"
+
+    # JWT Auth (override JWT_SECRET_KEY in production!)
+    jwt_secret_key: str = "dev-only-change-me-in-production-quickstock-ai-secret-key"
+    jwt_algorithm: str = "HS256"
+    jwt_expire_minutes: int = 720
+
+    # Paths
     artifacts_dir: Path = BACKEND_DIR / "artifacts"
     festivals_path: Path = BACKEND_DIR / "data" / "festivals.json"
 

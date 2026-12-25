@@ -1,0 +1,1 @@
+"""QuickStock AI FastAPI backend."""

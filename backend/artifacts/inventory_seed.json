@@ -1,0 +1,5402 @@
+[
+  {
+    "store_id": "STR01",
+    "item_id": "SKU001",
+    "on_hand": 270,
+    "reorder_point": 138,
+    "par_level": 288,
+    "avg_daily_units": 115.14,
+    "sold_last_24h": 122.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU002",
+    "on_hand": 769,
+    "reorder_point": 123,
+    "par_level": 256,
+    "avg_daily_units": 102.5,
+    "sold_last_24h": 109.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU003",
+    "on_hand": 39,
+    "reorder_point": 99,
+    "par_level": 206,
+    "avg_daily_units": 82.29,
+    "sold_last_24h": 102.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU004",
+    "on_hand": 179,
+    "reorder_point": 66,
+    "par_level": 138,
+    "avg_daily_units": 55.21,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU005",
+    "on_hand": 35,
+    "reorder_point": 59,
+    "par_level": 122,
+    "avg_daily_units": 48.79,
+    "sold_last_24h": 59.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU006",
+    "on_hand": 97,
+    "reorder_point": 32,
+    "par_level": 67,
+    "avg_daily_units": 26.93,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU007",
+    "on_hand": 130,
+    "reorder_point": 47,
+    "par_level": 97,
+    "avg_daily_units": 38.86,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU008",
+    "on_hand": 85,
+    "reorder_point": 57,
+    "par_level": 118,
+    "avg_daily_units": 47.21,
+    "sold_last_24h": 67.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU009",
+    "on_hand": 50,
+    "reorder_point": 44,
+    "par_level": 91,
+    "avg_daily_units": 36.5,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU010",
+    "on_hand": 91,
+    "reorder_point": 38,
+    "par_level": 80,
+    "avg_daily_units": 32.07,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU011",
+    "on_hand": 213,
+    "reorder_point": 120,
+    "par_level": 251,
+    "avg_daily_units": 100.21,
+    "sold_last_24h": 148.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU012",
+    "on_hand": 552,
+    "reorder_point": 81,
+    "par_level": 169,
+    "avg_daily_units": 67.71,
+    "sold_last_24h": 80.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU013",
+    "on_hand": 76,
+    "reorder_point": 53,
+    "par_level": 111,
+    "avg_daily_units": 44.5,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU014",
+    "on_hand": 126,
+    "reorder_point": 115,
+    "par_level": 239,
+    "avg_daily_units": 95.57,
+    "sold_last_24h": 100.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU015",
+    "on_hand": 21,
+    "reorder_point": 30,
+    "par_level": 62,
+    "avg_daily_units": 24.93,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU016",
+    "on_hand": 283,
+    "reorder_point": 92,
+    "par_level": 191,
+    "avg_daily_units": 76.29,
+    "sold_last_24h": 87.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU017",
+    "on_hand": 92,
+    "reorder_point": 51,
+    "par_level": 106,
+    "avg_daily_units": 42.5,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU018",
+    "on_hand": 77,
+    "reorder_point": 54,
+    "par_level": 113,
+    "avg_daily_units": 45.36,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU019",
+    "on_hand": 21,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.36,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU020",
+    "on_hand": 89,
+    "reorder_point": 130,
+    "par_level": 271,
+    "avg_daily_units": 108.21,
+    "sold_last_24h": 116.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU021",
+    "on_hand": 110,
+    "reorder_point": 39,
+    "par_level": 82,
+    "avg_daily_units": 32.64,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU022",
+    "on_hand": 88,
+    "reorder_point": 52,
+    "par_level": 109,
+    "avg_daily_units": 43.64,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU023",
+    "on_hand": 131,
+    "reorder_point": 48,
+    "par_level": 100,
+    "avg_daily_units": 39.86,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU024",
+    "on_hand": 90,
+    "reorder_point": 55,
+    "par_level": 115,
+    "avg_daily_units": 45.93,
+    "sold_last_24h": 46.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU025",
+    "on_hand": 83,
+    "reorder_point": 64,
+    "par_level": 132,
+    "avg_daily_units": 53.0,
+    "sold_last_24h": 58.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU026",
+    "on_hand": 52,
+    "reorder_point": 123,
+    "par_level": 257,
+    "avg_daily_units": 102.86,
+    "sold_last_24h": 151.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU027",
+    "on_hand": 176,
+    "reorder_point": 72,
+    "par_level": 150,
+    "avg_daily_units": 60.0,
+    "sold_last_24h": 88.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU028",
+    "on_hand": 181,
+    "reorder_point": 67,
+    "par_level": 140,
+    "avg_daily_units": 56.14,
+    "sold_last_24h": 81.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU029",
+    "on_hand": 87,
+    "reorder_point": 39,
+    "par_level": 81,
+    "avg_daily_units": 32.5,
+    "sold_last_24h": 48.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU030",
+    "on_hand": 22,
+    "reorder_point": 47,
+    "par_level": 98,
+    "avg_daily_units": 39.0,
+    "sold_last_24h": 56.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU031",
+    "on_hand": 184,
+    "reorder_point": 91,
+    "par_level": 190,
+    "avg_daily_units": 76.0,
+    "sold_last_24h": 84.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU032",
+    "on_hand": 350,
+    "reorder_point": 132,
+    "par_level": 274,
+    "avg_daily_units": 109.71,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU033",
+    "on_hand": 201,
+    "reorder_point": 92,
+    "par_level": 191,
+    "avg_daily_units": 76.29,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU034",
+    "on_hand": 161,
+    "reorder_point": 97,
+    "par_level": 202,
+    "avg_daily_units": 80.79,
+    "sold_last_24h": 70.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU035",
+    "on_hand": 21,
+    "reorder_point": 86,
+    "par_level": 180,
+    "avg_daily_units": 72.07,
+    "sold_last_24h": 62.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU036",
+    "on_hand": 73,
+    "reorder_point": 126,
+    "par_level": 262,
+    "avg_daily_units": 104.64,
+    "sold_last_24h": 98.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU037",
+    "on_hand": 266,
+    "reorder_point": 53,
+    "par_level": 111,
+    "avg_daily_units": 44.57,
+    "sold_last_24h": 51.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU038",
+    "on_hand": 8,
+    "reorder_point": 41,
+    "par_level": 85,
+    "avg_daily_units": 33.86,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU039",
+    "on_hand": 113,
+    "reorder_point": 47,
+    "par_level": 97,
+    "avg_daily_units": 38.79,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU040",
+    "on_hand": 99,
+    "reorder_point": 37,
+    "par_level": 76,
+    "avg_daily_units": 30.57,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU041",
+    "on_hand": 69,
+    "reorder_point": 36,
+    "par_level": 76,
+    "avg_daily_units": 30.36,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU042",
+    "on_hand": 34,
+    "reorder_point": 25,
+    "par_level": 52,
+    "avg_daily_units": 20.71,
+    "sold_last_24h": 17.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU043",
+    "on_hand": 4,
+    "reorder_point": 26,
+    "par_level": 53,
+    "avg_daily_units": 21.29,
+    "sold_last_24h": 18.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU044",
+    "on_hand": 46,
+    "reorder_point": 23,
+    "par_level": 48,
+    "avg_daily_units": 19.21,
+    "sold_last_24h": 15.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU045",
+    "on_hand": 15,
+    "reorder_point": 24,
+    "par_level": 50,
+    "avg_daily_units": 20.0,
+    "sold_last_24h": 14.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU046",
+    "on_hand": 22,
+    "reorder_point": 32,
+    "par_level": 66,
+    "avg_daily_units": 26.5,
+    "sold_last_24h": 22.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU047",
+    "on_hand": 64,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.29,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU048",
+    "on_hand": 61,
+    "reorder_point": 26,
+    "par_level": 54,
+    "avg_daily_units": 21.5,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU049",
+    "on_hand": 31,
+    "reorder_point": 26,
+    "par_level": 54,
+    "avg_daily_units": 21.64,
+    "sold_last_24h": 21.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU050",
+    "on_hand": 19,
+    "reorder_point": 24,
+    "par_level": 49,
+    "avg_daily_units": 19.71,
+    "sold_last_24h": 16.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU051",
+    "on_hand": 402,
+    "reorder_point": 64,
+    "par_level": 134,
+    "avg_daily_units": 53.5,
+    "sold_last_24h": 63.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU052",
+    "on_hand": 102,
+    "reorder_point": 33,
+    "par_level": 68,
+    "avg_daily_units": 27.36,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU053",
+    "on_hand": 163,
+    "reorder_point": 64,
+    "par_level": 133,
+    "avg_daily_units": 53.21,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU054",
+    "on_hand": 40,
+    "reorder_point": 25,
+    "par_level": 52,
+    "avg_daily_units": 20.79,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU055",
+    "on_hand": 13,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.14,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU056",
+    "on_hand": 48,
+    "reorder_point": 33,
+    "par_level": 70,
+    "avg_daily_units": 27.86,
+    "sold_last_24h": 28.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU057",
+    "on_hand": 156,
+    "reorder_point": 69,
+    "par_level": 144,
+    "avg_daily_units": 57.5,
+    "sold_last_24h": 56.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU058",
+    "on_hand": 39,
+    "reorder_point": 52,
+    "par_level": 107,
+    "avg_daily_units": 42.93,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU059",
+    "on_hand": 111,
+    "reorder_point": 43,
+    "par_level": 90,
+    "avg_daily_units": 36.07,
+    "sold_last_24h": 20.0
+  },
+  {
+    "store_id": "STR01",
+    "item_id": "SKU060",
+    "on_hand": 131,
+    "reorder_point": 56,
+    "par_level": 116,
+    "avg_daily_units": 46.36,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU001",
+    "on_hand": 646,
+    "reorder_point": 268,
+    "par_level": 559,
+    "avg_daily_units": 223.5,
+    "sold_last_24h": 220.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU002",
+    "on_hand": 43,
+    "reorder_point": 178,
+    "par_level": 372,
+    "avg_daily_units": 148.64,
+    "sold_last_24h": 170.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU003",
+    "on_hand": 35,
+    "reorder_point": 135,
+    "par_level": 281,
+    "avg_daily_units": 112.5,
+    "sold_last_24h": 114.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU004",
+    "on_hand": 125,
+    "reorder_point": 95,
+    "par_level": 198,
+    "avg_daily_units": 79.36,
+    "sold_last_24h": 76.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU005",
+    "on_hand": 58,
+    "reorder_point": 89,
+    "par_level": 186,
+    "avg_daily_units": 74.57,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU006",
+    "on_hand": 36,
+    "reorder_point": 46,
+    "par_level": 96,
+    "avg_daily_units": 38.57,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU007",
+    "on_hand": 119,
+    "reorder_point": 68,
+    "par_level": 141,
+    "avg_daily_units": 56.43,
+    "sold_last_24h": 72.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU008",
+    "on_hand": 80,
+    "reorder_point": 76,
+    "par_level": 159,
+    "avg_daily_units": 63.5,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU009",
+    "on_hand": 282,
+    "reorder_point": 50,
+    "par_level": 104,
+    "avg_daily_units": 41.57,
+    "sold_last_24h": 49.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU010",
+    "on_hand": 59,
+    "reorder_point": 50,
+    "par_level": 104,
+    "avg_daily_units": 41.64,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU011",
+    "on_hand": 433,
+    "reorder_point": 210,
+    "par_level": 437,
+    "avg_daily_units": 174.79,
+    "sold_last_24h": 178.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU012",
+    "on_hand": 724,
+    "reorder_point": 123,
+    "par_level": 256,
+    "avg_daily_units": 102.21,
+    "sold_last_24h": 121.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU013",
+    "on_hand": 136,
+    "reorder_point": 86,
+    "par_level": 179,
+    "avg_daily_units": 71.71,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU014",
+    "on_hand": 301,
+    "reorder_point": 141,
+    "par_level": 294,
+    "avg_daily_units": 117.71,
+    "sold_last_24h": 125.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU015",
+    "on_hand": 46,
+    "reorder_point": 44,
+    "par_level": 91,
+    "avg_daily_units": 36.36,
+    "sold_last_24h": 48.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU016",
+    "on_hand": 493,
+    "reorder_point": 168,
+    "par_level": 349,
+    "avg_daily_units": 139.71,
+    "sold_last_24h": 170.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU017",
+    "on_hand": 44,
+    "reorder_point": 68,
+    "par_level": 143,
+    "avg_daily_units": 57.07,
+    "sold_last_24h": 80.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU018",
+    "on_hand": 41,
+    "reorder_point": 60,
+    "par_level": 125,
+    "avg_daily_units": 50.07,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU019",
+    "on_hand": 136,
+    "reorder_point": 56,
+    "par_level": 116,
+    "avg_daily_units": 46.5,
+    "sold_last_24h": 51.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU020",
+    "on_hand": 463,
+    "reorder_point": 174,
+    "par_level": 362,
+    "avg_daily_units": 144.79,
+    "sold_last_24h": 176.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU021",
+    "on_hand": 45,
+    "reorder_point": 57,
+    "par_level": 119,
+    "avg_daily_units": 47.79,
+    "sold_last_24h": 56.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU022",
+    "on_hand": 40,
+    "reorder_point": 92,
+    "par_level": 191,
+    "avg_daily_units": 76.5,
+    "sold_last_24h": 60.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU023",
+    "on_hand": 107,
+    "reorder_point": 59,
+    "par_level": 123,
+    "avg_daily_units": 49.21,
+    "sold_last_24h": 39.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU024",
+    "on_hand": 179,
+    "reorder_point": 65,
+    "par_level": 135,
+    "avg_daily_units": 54.14,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU025",
+    "on_hand": 285,
+    "reorder_point": 93,
+    "par_level": 194,
+    "avg_daily_units": 77.43,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU026",
+    "on_hand": 330,
+    "reorder_point": 156,
+    "par_level": 325,
+    "avg_daily_units": 130.14,
+    "sold_last_24h": 182.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU027",
+    "on_hand": 287,
+    "reorder_point": 95,
+    "par_level": 198,
+    "avg_daily_units": 79.0,
+    "sold_last_24h": 112.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU028",
+    "on_hand": 45,
+    "reorder_point": 105,
+    "par_level": 218,
+    "avg_daily_units": 87.14,
+    "sold_last_24h": 121.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU029",
+    "on_hand": 190,
+    "reorder_point": 60,
+    "par_level": 126,
+    "avg_daily_units": 50.21,
+    "sold_last_24h": 85.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU030",
+    "on_hand": 478,
+    "reorder_point": 75,
+    "par_level": 156,
+    "avg_daily_units": 62.29,
+    "sold_last_24h": 112.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU031",
+    "on_hand": 1106,
+    "reorder_point": 163,
+    "par_level": 339,
+    "avg_daily_units": 135.71,
+    "sold_last_24h": 128.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU032",
+    "on_hand": 276,
+    "reorder_point": 164,
+    "par_level": 341,
+    "avg_daily_units": 136.57,
+    "sold_last_24h": 173.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU033",
+    "on_hand": 379,
+    "reorder_point": 156,
+    "par_level": 325,
+    "avg_daily_units": 129.86,
+    "sold_last_24h": 114.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU034",
+    "on_hand": 148,
+    "reorder_point": 123,
+    "par_level": 256,
+    "avg_daily_units": 102.57,
+    "sold_last_24h": 113.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU035",
+    "on_hand": 152,
+    "reorder_point": 97,
+    "par_level": 202,
+    "avg_daily_units": 80.71,
+    "sold_last_24h": 92.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU036",
+    "on_hand": 1074,
+    "reorder_point": 215,
+    "par_level": 448,
+    "avg_daily_units": 179.07,
+    "sold_last_24h": 166.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU037",
+    "on_hand": 66,
+    "reorder_point": 88,
+    "par_level": 182,
+    "avg_daily_units": 72.93,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU038",
+    "on_hand": 26,
+    "reorder_point": 53,
+    "par_level": 110,
+    "avg_daily_units": 43.86,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU039",
+    "on_hand": 235,
+    "reorder_point": 81,
+    "par_level": 169,
+    "avg_daily_units": 67.64,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU040",
+    "on_hand": 28,
+    "reorder_point": 53,
+    "par_level": 109,
+    "avg_daily_units": 43.79,
+    "sold_last_24h": 42.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU041",
+    "on_hand": 156,
+    "reorder_point": 50,
+    "par_level": 105,
+    "avg_daily_units": 41.86,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU042",
+    "on_hand": 53,
+    "reorder_point": 41,
+    "par_level": 85,
+    "avg_daily_units": 33.86,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU043",
+    "on_hand": 8,
+    "reorder_point": 45,
+    "par_level": 94,
+    "avg_daily_units": 37.57,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU044",
+    "on_hand": 29,
+    "reorder_point": 42,
+    "par_level": 88,
+    "avg_daily_units": 35.21,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU045",
+    "on_hand": 22,
+    "reorder_point": 36,
+    "par_level": 74,
+    "avg_daily_units": 29.64,
+    "sold_last_24h": 19.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU046",
+    "on_hand": 115,
+    "reorder_point": 51,
+    "par_level": 106,
+    "avg_daily_units": 42.36,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU047",
+    "on_hand": 42,
+    "reorder_point": 57,
+    "par_level": 120,
+    "avg_daily_units": 47.86,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU048",
+    "on_hand": 104,
+    "reorder_point": 40,
+    "par_level": 83,
+    "avg_daily_units": 33.36,
+    "sold_last_24h": 21.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU049",
+    "on_hand": 22,
+    "reorder_point": 46,
+    "par_level": 96,
+    "avg_daily_units": 38.57,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU050",
+    "on_hand": 186,
+    "reorder_point": 34,
+    "par_level": 71,
+    "avg_daily_units": 28.5,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU051",
+    "on_hand": 164,
+    "reorder_point": 80,
+    "par_level": 166,
+    "avg_daily_units": 66.5,
+    "sold_last_24h": 62.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU052",
+    "on_hand": 192,
+    "reorder_point": 62,
+    "par_level": 130,
+    "avg_daily_units": 52.0,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU053",
+    "on_hand": 295,
+    "reorder_point": 98,
+    "par_level": 205,
+    "avg_daily_units": 81.93,
+    "sold_last_24h": 76.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU054",
+    "on_hand": 9,
+    "reorder_point": 33,
+    "par_level": 69,
+    "avg_daily_units": 27.71,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU055",
+    "on_hand": 54,
+    "reorder_point": 44,
+    "par_level": 91,
+    "avg_daily_units": 36.5,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU056",
+    "on_hand": 24,
+    "reorder_point": 41,
+    "par_level": 86,
+    "avg_daily_units": 34.21,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU057",
+    "on_hand": 577,
+    "reorder_point": 97,
+    "par_level": 201,
+    "avg_daily_units": 80.57,
+    "sold_last_24h": 84.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU058",
+    "on_hand": 498,
+    "reorder_point": 76,
+    "par_level": 158,
+    "avg_daily_units": 63.36,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU059",
+    "on_hand": 166,
+    "reorder_point": 61,
+    "par_level": 128,
+    "avg_daily_units": 51.14,
+    "sold_last_24h": 63.0
+  },
+  {
+    "store_id": "STR02",
+    "item_id": "SKU060",
+    "on_hand": 14,
+    "reorder_point": 87,
+    "par_level": 182,
+    "avg_daily_units": 72.71,
+    "sold_last_24h": 94.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU001",
+    "on_hand": 493,
+    "reorder_point": 181,
+    "par_level": 377,
+    "avg_daily_units": 150.71,
+    "sold_last_24h": 160.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU002",
+    "on_hand": 93,
+    "reorder_point": 148,
+    "par_level": 309,
+    "avg_daily_units": 123.5,
+    "sold_last_24h": 111.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU003",
+    "on_hand": 297,
+    "reorder_point": 103,
+    "par_level": 215,
+    "avg_daily_units": 86.0,
+    "sold_last_24h": 79.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU004",
+    "on_hand": 148,
+    "reorder_point": 78,
+    "par_level": 162,
+    "avg_daily_units": 65.0,
+    "sold_last_24h": 73.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU005",
+    "on_hand": 131,
+    "reorder_point": 68,
+    "par_level": 141,
+    "avg_daily_units": 56.57,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU006",
+    "on_hand": 116,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.5,
+    "sold_last_24h": 42.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU007",
+    "on_hand": 71,
+    "reorder_point": 46,
+    "par_level": 96,
+    "avg_daily_units": 38.43,
+    "sold_last_24h": 51.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU008",
+    "on_hand": 41,
+    "reorder_point": 57,
+    "par_level": 118,
+    "avg_daily_units": 47.21,
+    "sold_last_24h": 54.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU009",
+    "on_hand": 42,
+    "reorder_point": 35,
+    "par_level": 72,
+    "avg_daily_units": 28.79,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU010",
+    "on_hand": 10,
+    "reorder_point": 35,
+    "par_level": 72,
+    "avg_daily_units": 28.93,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU011",
+    "on_hand": 119,
+    "reorder_point": 160,
+    "par_level": 332,
+    "avg_daily_units": 132.93,
+    "sold_last_24h": 148.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU012",
+    "on_hand": 119,
+    "reorder_point": 91,
+    "par_level": 189,
+    "avg_daily_units": 75.5,
+    "sold_last_24h": 112.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU013",
+    "on_hand": 302,
+    "reorder_point": 63,
+    "par_level": 132,
+    "avg_daily_units": 52.64,
+    "sold_last_24h": 60.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU014",
+    "on_hand": 135,
+    "reorder_point": 102,
+    "par_level": 212,
+    "avg_daily_units": 84.64,
+    "sold_last_24h": 113.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU015",
+    "on_hand": 12,
+    "reorder_point": 29,
+    "par_level": 61,
+    "avg_daily_units": 24.36,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU016",
+    "on_hand": 18,
+    "reorder_point": 104,
+    "par_level": 216,
+    "avg_daily_units": 86.43,
+    "sold_last_24h": 92.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU017",
+    "on_hand": 18,
+    "reorder_point": 64,
+    "par_level": 132,
+    "avg_daily_units": 53.0,
+    "sold_last_24h": 67.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU018",
+    "on_hand": 98,
+    "reorder_point": 53,
+    "par_level": 110,
+    "avg_daily_units": 44.07,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU019",
+    "on_hand": 66,
+    "reorder_point": 32,
+    "par_level": 66,
+    "avg_daily_units": 26.36,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU020",
+    "on_hand": 1078,
+    "reorder_point": 161,
+    "par_level": 336,
+    "avg_daily_units": 134.57,
+    "sold_last_24h": 165.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU021",
+    "on_hand": 9,
+    "reorder_point": 50,
+    "par_level": 104,
+    "avg_daily_units": 41.5,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU022",
+    "on_hand": 26,
+    "reorder_point": 51,
+    "par_level": 107,
+    "avg_daily_units": 42.71,
+    "sold_last_24h": 49.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU023",
+    "on_hand": 76,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.5,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU024",
+    "on_hand": 12,
+    "reorder_point": 55,
+    "par_level": 114,
+    "avg_daily_units": 45.5,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU025",
+    "on_hand": 87,
+    "reorder_point": 72,
+    "par_level": 149,
+    "avg_daily_units": 59.71,
+    "sold_last_24h": 51.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU026",
+    "on_hand": 116,
+    "reorder_point": 105,
+    "par_level": 218,
+    "avg_daily_units": 87.14,
+    "sold_last_24h": 146.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU027",
+    "on_hand": 377,
+    "reorder_point": 82,
+    "par_level": 170,
+    "avg_daily_units": 68.14,
+    "sold_last_24h": 80.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU028",
+    "on_hand": 210,
+    "reorder_point": 71,
+    "par_level": 148,
+    "avg_daily_units": 59.29,
+    "sold_last_24h": 80.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU029",
+    "on_hand": 240,
+    "reorder_point": 37,
+    "par_level": 77,
+    "avg_daily_units": 30.64,
+    "sold_last_24h": 49.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU030",
+    "on_hand": 126,
+    "reorder_point": 53,
+    "par_level": 109,
+    "avg_daily_units": 43.79,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU031",
+    "on_hand": 148,
+    "reorder_point": 115,
+    "par_level": 239,
+    "avg_daily_units": 95.57,
+    "sold_last_24h": 98.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU032",
+    "on_hand": 232,
+    "reorder_point": 110,
+    "par_level": 229,
+    "avg_daily_units": 91.5,
+    "sold_last_24h": 91.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU033",
+    "on_hand": 662,
+    "reorder_point": 118,
+    "par_level": 246,
+    "avg_daily_units": 98.43,
+    "sold_last_24h": 97.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU034",
+    "on_hand": 235,
+    "reorder_point": 98,
+    "par_level": 205,
+    "avg_daily_units": 81.93,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU035",
+    "on_hand": 109,
+    "reorder_point": 83,
+    "par_level": 174,
+    "avg_daily_units": 69.57,
+    "sold_last_24h": 71.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU036",
+    "on_hand": 274,
+    "reorder_point": 144,
+    "par_level": 300,
+    "avg_daily_units": 120.0,
+    "sold_last_24h": 120.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU037",
+    "on_hand": 36,
+    "reorder_point": 65,
+    "par_level": 135,
+    "avg_daily_units": 53.93,
+    "sold_last_24h": 58.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU038",
+    "on_hand": 62,
+    "reorder_point": 36,
+    "par_level": 76,
+    "avg_daily_units": 30.36,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU039",
+    "on_hand": 144,
+    "reorder_point": 58,
+    "par_level": 121,
+    "avg_daily_units": 48.21,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU040",
+    "on_hand": 100,
+    "reorder_point": 33,
+    "par_level": 68,
+    "avg_daily_units": 27.29,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU041",
+    "on_hand": 241,
+    "reorder_point": 43,
+    "par_level": 89,
+    "avg_daily_units": 35.5,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU042",
+    "on_hand": 59,
+    "reorder_point": 27,
+    "par_level": 57,
+    "avg_daily_units": 22.71,
+    "sold_last_24h": 19.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU043",
+    "on_hand": 70,
+    "reorder_point": 29,
+    "par_level": 60,
+    "avg_daily_units": 24.07,
+    "sold_last_24h": 16.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU044",
+    "on_hand": 66,
+    "reorder_point": 31,
+    "par_level": 64,
+    "avg_daily_units": 25.43,
+    "sold_last_24h": 20.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU045",
+    "on_hand": 44,
+    "reorder_point": 27,
+    "par_level": 57,
+    "avg_daily_units": 22.64,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU046",
+    "on_hand": 46,
+    "reorder_point": 32,
+    "par_level": 67,
+    "avg_daily_units": 26.79,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU047",
+    "on_hand": 105,
+    "reorder_point": 37,
+    "par_level": 76,
+    "avg_daily_units": 30.57,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU048",
+    "on_hand": 19,
+    "reorder_point": 29,
+    "par_level": 60,
+    "avg_daily_units": 24.0,
+    "sold_last_24h": 19.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU049",
+    "on_hand": 10,
+    "reorder_point": 30,
+    "par_level": 62,
+    "avg_daily_units": 24.79,
+    "sold_last_24h": 24.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU050",
+    "on_hand": 11,
+    "reorder_point": 28,
+    "par_level": 59,
+    "avg_daily_units": 23.43,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU051",
+    "on_hand": 62,
+    "reorder_point": 78,
+    "par_level": 163,
+    "avg_daily_units": 65.07,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU052",
+    "on_hand": 103,
+    "reorder_point": 45,
+    "par_level": 94,
+    "avg_daily_units": 37.5,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU053",
+    "on_hand": 207,
+    "reorder_point": 76,
+    "par_level": 158,
+    "avg_daily_units": 63.36,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU054",
+    "on_hand": 166,
+    "reorder_point": 33,
+    "par_level": 69,
+    "avg_daily_units": 27.5,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU055",
+    "on_hand": 42,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.14,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU056",
+    "on_hand": 57,
+    "reorder_point": 42,
+    "par_level": 87,
+    "avg_daily_units": 34.79,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU057",
+    "on_hand": 156,
+    "reorder_point": 70,
+    "par_level": 145,
+    "avg_daily_units": 57.93,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU058",
+    "on_hand": 124,
+    "reorder_point": 58,
+    "par_level": 122,
+    "avg_daily_units": 48.64,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU059",
+    "on_hand": 130,
+    "reorder_point": 48,
+    "par_level": 99,
+    "avg_daily_units": 39.79,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR03",
+    "item_id": "SKU060",
+    "on_hand": 126,
+    "reorder_point": 55,
+    "par_level": 114,
+    "avg_daily_units": 45.5,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU001",
+    "on_hand": 1177,
+    "reorder_point": 253,
+    "par_level": 526,
+    "avg_daily_units": 210.43,
+    "sold_last_24h": 234.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU002",
+    "on_hand": 68,
+    "reorder_point": 150,
+    "par_level": 313,
+    "avg_daily_units": 125.21,
+    "sold_last_24h": 132.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU003",
+    "on_hand": 225,
+    "reorder_point": 118,
+    "par_level": 246,
+    "avg_daily_units": 98.5,
+    "sold_last_24h": 91.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU004",
+    "on_hand": 230,
+    "reorder_point": 94,
+    "par_level": 195,
+    "avg_daily_units": 77.93,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU005",
+    "on_hand": 248,
+    "reorder_point": 84,
+    "par_level": 176,
+    "avg_daily_units": 70.21,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU006",
+    "on_hand": 67,
+    "reorder_point": 42,
+    "par_level": 88,
+    "avg_daily_units": 35.29,
+    "sold_last_24h": 56.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU007",
+    "on_hand": 95,
+    "reorder_point": 57,
+    "par_level": 118,
+    "avg_daily_units": 47.21,
+    "sold_last_24h": 62.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU008",
+    "on_hand": 26,
+    "reorder_point": 55,
+    "par_level": 115,
+    "avg_daily_units": 46.0,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU009",
+    "on_hand": 278,
+    "reorder_point": 50,
+    "par_level": 105,
+    "avg_daily_units": 41.86,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU010",
+    "on_hand": 113,
+    "reorder_point": 44,
+    "par_level": 91,
+    "avg_daily_units": 36.5,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU011",
+    "on_hand": 518,
+    "reorder_point": 171,
+    "par_level": 357,
+    "avg_daily_units": 142.64,
+    "sold_last_24h": 147.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU012",
+    "on_hand": 268,
+    "reorder_point": 131,
+    "par_level": 274,
+    "avg_daily_units": 109.43,
+    "sold_last_24h": 121.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU013",
+    "on_hand": 270,
+    "reorder_point": 86,
+    "par_level": 179,
+    "avg_daily_units": 71.71,
+    "sold_last_24h": 78.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU014",
+    "on_hand": 422,
+    "reorder_point": 138,
+    "par_level": 287,
+    "avg_daily_units": 114.93,
+    "sold_last_24h": 146.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU015",
+    "on_hand": 33,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 36.86,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU016",
+    "on_hand": 160,
+    "reorder_point": 127,
+    "par_level": 264,
+    "avg_daily_units": 105.57,
+    "sold_last_24h": 127.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU017",
+    "on_hand": 193,
+    "reorder_point": 78,
+    "par_level": 162,
+    "avg_daily_units": 64.79,
+    "sold_last_24h": 101.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU018",
+    "on_hand": 16,
+    "reorder_point": 65,
+    "par_level": 135,
+    "avg_daily_units": 54.14,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU019",
+    "on_hand": 85,
+    "reorder_point": 52,
+    "par_level": 108,
+    "avg_daily_units": 43.36,
+    "sold_last_24h": 46.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU020",
+    "on_hand": 334,
+    "reorder_point": 171,
+    "par_level": 355,
+    "avg_daily_units": 142.14,
+    "sold_last_24h": 155.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU021",
+    "on_hand": 180,
+    "reorder_point": 60,
+    "par_level": 125,
+    "avg_daily_units": 50.14,
+    "sold_last_24h": 47.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU022",
+    "on_hand": 97,
+    "reorder_point": 78,
+    "par_level": 162,
+    "avg_daily_units": 65.0,
+    "sold_last_24h": 60.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU023",
+    "on_hand": 411,
+    "reorder_point": 61,
+    "par_level": 127,
+    "avg_daily_units": 50.71,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU024",
+    "on_hand": 182,
+    "reorder_point": 65,
+    "par_level": 135,
+    "avg_daily_units": 54.0,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU025",
+    "on_hand": 79,
+    "reorder_point": 97,
+    "par_level": 203,
+    "avg_daily_units": 81.07,
+    "sold_last_24h": 79.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU026",
+    "on_hand": 369,
+    "reorder_point": 153,
+    "par_level": 319,
+    "avg_daily_units": 127.79,
+    "sold_last_24h": 163.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU027",
+    "on_hand": 38,
+    "reorder_point": 103,
+    "par_level": 216,
+    "avg_daily_units": 86.21,
+    "sold_last_24h": 117.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU028",
+    "on_hand": 17,
+    "reorder_point": 87,
+    "par_level": 182,
+    "avg_daily_units": 72.64,
+    "sold_last_24h": 101.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU029",
+    "on_hand": 37,
+    "reorder_point": 50,
+    "par_level": 105,
+    "avg_daily_units": 41.93,
+    "sold_last_24h": 72.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU030",
+    "on_hand": 54,
+    "reorder_point": 70,
+    "par_level": 145,
+    "avg_daily_units": 58.14,
+    "sold_last_24h": 78.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU031",
+    "on_hand": 137,
+    "reorder_point": 127,
+    "par_level": 265,
+    "avg_daily_units": 105.93,
+    "sold_last_24h": 81.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU032",
+    "on_hand": 25,
+    "reorder_point": 176,
+    "par_level": 368,
+    "avg_daily_units": 147.07,
+    "sold_last_24h": 123.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU033",
+    "on_hand": 368,
+    "reorder_point": 134,
+    "par_level": 280,
+    "avg_daily_units": 111.93,
+    "sold_last_24h": 102.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU034",
+    "on_hand": 98,
+    "reorder_point": 129,
+    "par_level": 269,
+    "avg_daily_units": 107.71,
+    "sold_last_24h": 113.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU035",
+    "on_hand": 34,
+    "reorder_point": 98,
+    "par_level": 204,
+    "avg_daily_units": 81.79,
+    "sold_last_24h": 87.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU036",
+    "on_hand": 1261,
+    "reorder_point": 195,
+    "par_level": 407,
+    "avg_daily_units": 162.79,
+    "sold_last_24h": 127.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU037",
+    "on_hand": 245,
+    "reorder_point": 87,
+    "par_level": 182,
+    "avg_daily_units": 72.64,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU038",
+    "on_hand": 10,
+    "reorder_point": 55,
+    "par_level": 115,
+    "avg_daily_units": 46.0,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU039",
+    "on_hand": 46,
+    "reorder_point": 75,
+    "par_level": 156,
+    "avg_daily_units": 62.29,
+    "sold_last_24h": 59.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU040",
+    "on_hand": 112,
+    "reorder_point": 47,
+    "par_level": 98,
+    "avg_daily_units": 39.36,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU041",
+    "on_hand": 212,
+    "reorder_point": 44,
+    "par_level": 93,
+    "avg_daily_units": 37.07,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU042",
+    "on_hand": 57,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.71,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU043",
+    "on_hand": 83,
+    "reorder_point": 33,
+    "par_level": 68,
+    "avg_daily_units": 27.36,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU044",
+    "on_hand": 239,
+    "reorder_point": 40,
+    "par_level": 83,
+    "avg_daily_units": 33.07,
+    "sold_last_24h": 24.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU045",
+    "on_hand": 8,
+    "reorder_point": 28,
+    "par_level": 58,
+    "avg_daily_units": 23.29,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU046",
+    "on_hand": 13,
+    "reorder_point": 36,
+    "par_level": 74,
+    "avg_daily_units": 29.71,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU047",
+    "on_hand": 78,
+    "reorder_point": 56,
+    "par_level": 118,
+    "avg_daily_units": 47.07,
+    "sold_last_24h": 42.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU048",
+    "on_hand": 6,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.36,
+    "sold_last_24h": 24.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU049",
+    "on_hand": 234,
+    "reorder_point": 42,
+    "par_level": 87,
+    "avg_daily_units": 34.93,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU050",
+    "on_hand": 89,
+    "reorder_point": 37,
+    "par_level": 78,
+    "avg_daily_units": 31.21,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU051",
+    "on_hand": 121,
+    "reorder_point": 92,
+    "par_level": 192,
+    "avg_daily_units": 76.64,
+    "sold_last_24h": 79.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU052",
+    "on_hand": 238,
+    "reorder_point": 46,
+    "par_level": 96,
+    "avg_daily_units": 38.5,
+    "sold_last_24h": 39.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU053",
+    "on_hand": 239,
+    "reorder_point": 95,
+    "par_level": 198,
+    "avg_daily_units": 79.0,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU054",
+    "on_hand": 127,
+    "reorder_point": 42,
+    "par_level": 87,
+    "avg_daily_units": 34.93,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU055",
+    "on_hand": 29,
+    "reorder_point": 47,
+    "par_level": 98,
+    "avg_daily_units": 39.07,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU056",
+    "on_hand": 90,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 36.93,
+    "sold_last_24h": 47.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU057",
+    "on_hand": 45,
+    "reorder_point": 96,
+    "par_level": 200,
+    "avg_daily_units": 80.14,
+    "sold_last_24h": 88.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU058",
+    "on_hand": 141,
+    "reorder_point": 85,
+    "par_level": 177,
+    "avg_daily_units": 70.79,
+    "sold_last_24h": 67.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU059",
+    "on_hand": 169,
+    "reorder_point": 73,
+    "par_level": 151,
+    "avg_daily_units": 60.43,
+    "sold_last_24h": 70.0
+  },
+  {
+    "store_id": "STR04",
+    "item_id": "SKU060",
+    "on_hand": 160,
+    "reorder_point": 85,
+    "par_level": 176,
+    "avg_daily_units": 70.5,
+    "sold_last_24h": 74.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU001",
+    "on_hand": 321,
+    "reorder_point": 218,
+    "par_level": 455,
+    "avg_daily_units": 182.0,
+    "sold_last_24h": 173.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU002",
+    "on_hand": 222,
+    "reorder_point": 132,
+    "par_level": 274,
+    "avg_daily_units": 109.64,
+    "sold_last_24h": 88.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU003",
+    "on_hand": 28,
+    "reorder_point": 117,
+    "par_level": 244,
+    "avg_daily_units": 97.71,
+    "sold_last_24h": 125.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU004",
+    "on_hand": 120,
+    "reorder_point": 81,
+    "par_level": 168,
+    "avg_daily_units": 67.14,
+    "sold_last_24h": 48.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU005",
+    "on_hand": 130,
+    "reorder_point": 58,
+    "par_level": 122,
+    "avg_daily_units": 48.64,
+    "sold_last_24h": 42.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU006",
+    "on_hand": 79,
+    "reorder_point": 33,
+    "par_level": 68,
+    "avg_daily_units": 27.36,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU007",
+    "on_hand": 77,
+    "reorder_point": 46,
+    "par_level": 95,
+    "avg_daily_units": 37.93,
+    "sold_last_24h": 47.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU008",
+    "on_hand": 124,
+    "reorder_point": 57,
+    "par_level": 118,
+    "avg_daily_units": 47.21,
+    "sold_last_24h": 63.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU009",
+    "on_hand": 106,
+    "reorder_point": 45,
+    "par_level": 94,
+    "avg_daily_units": 37.64,
+    "sold_last_24h": 58.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU010",
+    "on_hand": 87,
+    "reorder_point": 41,
+    "par_level": 86,
+    "avg_daily_units": 34.5,
+    "sold_last_24h": 46.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU011",
+    "on_hand": 505,
+    "reorder_point": 173,
+    "par_level": 360,
+    "avg_daily_units": 144.0,
+    "sold_last_24h": 150.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU012",
+    "on_hand": 661,
+    "reorder_point": 116,
+    "par_level": 241,
+    "avg_daily_units": 96.29,
+    "sold_last_24h": 126.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU013",
+    "on_hand": 247,
+    "reorder_point": 91,
+    "par_level": 189,
+    "avg_daily_units": 75.43,
+    "sold_last_24h": 88.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU014",
+    "on_hand": 354,
+    "reorder_point": 126,
+    "par_level": 262,
+    "avg_daily_units": 104.79,
+    "sold_last_24h": 108.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU015",
+    "on_hand": 45,
+    "reorder_point": 36,
+    "par_level": 75,
+    "avg_daily_units": 30.0,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU016",
+    "on_hand": 42,
+    "reorder_point": 117,
+    "par_level": 244,
+    "avg_daily_units": 97.71,
+    "sold_last_24h": 118.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU017",
+    "on_hand": 12,
+    "reorder_point": 61,
+    "par_level": 127,
+    "avg_daily_units": 50.71,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU018",
+    "on_hand": 77,
+    "reorder_point": 56,
+    "par_level": 116,
+    "avg_daily_units": 46.5,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU019",
+    "on_hand": 109,
+    "reorder_point": 42,
+    "par_level": 87,
+    "avg_daily_units": 34.86,
+    "sold_last_24h": 49.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU020",
+    "on_hand": 57,
+    "reorder_point": 162,
+    "par_level": 338,
+    "avg_daily_units": 135.29,
+    "sold_last_24h": 166.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU021",
+    "on_hand": 316,
+    "reorder_point": 59,
+    "par_level": 123,
+    "avg_daily_units": 49.14,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU022",
+    "on_hand": 42,
+    "reorder_point": 64,
+    "par_level": 133,
+    "avg_daily_units": 53.29,
+    "sold_last_24h": 51.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU023",
+    "on_hand": 30,
+    "reorder_point": 53,
+    "par_level": 111,
+    "avg_daily_units": 44.43,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU024",
+    "on_hand": 439,
+    "reorder_point": 62,
+    "par_level": 129,
+    "avg_daily_units": 51.71,
+    "sold_last_24h": 42.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU025",
+    "on_hand": 113,
+    "reorder_point": 67,
+    "par_level": 140,
+    "avg_daily_units": 56.07,
+    "sold_last_24h": 51.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU026",
+    "on_hand": 384,
+    "reorder_point": 152,
+    "par_level": 317,
+    "avg_daily_units": 126.64,
+    "sold_last_24h": 155.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU027",
+    "on_hand": 222,
+    "reorder_point": 93,
+    "par_level": 193,
+    "avg_daily_units": 77.36,
+    "sold_last_24h": 104.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU028",
+    "on_hand": 13,
+    "reorder_point": 71,
+    "par_level": 149,
+    "avg_daily_units": 59.5,
+    "sold_last_24h": 85.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU029",
+    "on_hand": 55,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.64,
+    "sold_last_24h": 56.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU030",
+    "on_hand": 42,
+    "reorder_point": 56,
+    "par_level": 117,
+    "avg_daily_units": 46.93,
+    "sold_last_24h": 59.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU031",
+    "on_hand": 757,
+    "reorder_point": 129,
+    "par_level": 269,
+    "avg_daily_units": 107.64,
+    "sold_last_24h": 98.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU032",
+    "on_hand": 422,
+    "reorder_point": 134,
+    "par_level": 280,
+    "avg_daily_units": 111.86,
+    "sold_last_24h": 90.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU033",
+    "on_hand": 82,
+    "reorder_point": 137,
+    "par_level": 285,
+    "avg_daily_units": 114.14,
+    "sold_last_24h": 119.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU034",
+    "on_hand": 148,
+    "reorder_point": 126,
+    "par_level": 262,
+    "avg_daily_units": 104.93,
+    "sold_last_24h": 109.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU035",
+    "on_hand": 162,
+    "reorder_point": 83,
+    "par_level": 174,
+    "avg_daily_units": 69.5,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU036",
+    "on_hand": 254,
+    "reorder_point": 191,
+    "par_level": 399,
+    "avg_daily_units": 159.43,
+    "sold_last_24h": 152.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU037",
+    "on_hand": 52,
+    "reorder_point": 66,
+    "par_level": 138,
+    "avg_daily_units": 55.07,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU038",
+    "on_hand": 8,
+    "reorder_point": 43,
+    "par_level": 89,
+    "avg_daily_units": 35.71,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU039",
+    "on_hand": 107,
+    "reorder_point": 52,
+    "par_level": 108,
+    "avg_daily_units": 43.14,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU040",
+    "on_hand": 91,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 36.64,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU041",
+    "on_hand": 7,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.29,
+    "sold_last_24h": 28.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU042",
+    "on_hand": 79,
+    "reorder_point": 33,
+    "par_level": 69,
+    "avg_daily_units": 27.79,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU043",
+    "on_hand": 83,
+    "reorder_point": 34,
+    "par_level": 71,
+    "avg_daily_units": 28.29,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU044",
+    "on_hand": 33,
+    "reorder_point": 30,
+    "par_level": 62,
+    "avg_daily_units": 24.79,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU045",
+    "on_hand": 66,
+    "reorder_point": 30,
+    "par_level": 63,
+    "avg_daily_units": 25.36,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU046",
+    "on_hand": 119,
+    "reorder_point": 42,
+    "par_level": 88,
+    "avg_daily_units": 35.14,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU047",
+    "on_hand": 111,
+    "reorder_point": 41,
+    "par_level": 86,
+    "avg_daily_units": 34.57,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU048",
+    "on_hand": 179,
+    "reorder_point": 31,
+    "par_level": 65,
+    "avg_daily_units": 26.0,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU049",
+    "on_hand": 239,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.5,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU050",
+    "on_hand": 150,
+    "reorder_point": 28,
+    "par_level": 59,
+    "avg_daily_units": 23.64,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU051",
+    "on_hand": 130,
+    "reorder_point": 60,
+    "par_level": 126,
+    "avg_daily_units": 50.21,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU052",
+    "on_hand": 28,
+    "reorder_point": 48,
+    "par_level": 100,
+    "avg_daily_units": 40.0,
+    "sold_last_24h": 39.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU053",
+    "on_hand": 512,
+    "reorder_point": 84,
+    "par_level": 176,
+    "avg_daily_units": 70.29,
+    "sold_last_24h": 68.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU054",
+    "on_hand": 19,
+    "reorder_point": 34,
+    "par_level": 71,
+    "avg_daily_units": 28.36,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU055",
+    "on_hand": 19,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 36.86,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU056",
+    "on_hand": 238,
+    "reorder_point": 43,
+    "par_level": 89,
+    "avg_daily_units": 35.57,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU057",
+    "on_hand": 174,
+    "reorder_point": 76,
+    "par_level": 158,
+    "avg_daily_units": 63.29,
+    "sold_last_24h": 78.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU058",
+    "on_hand": 12,
+    "reorder_point": 60,
+    "par_level": 126,
+    "avg_daily_units": 50.29,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU059",
+    "on_hand": 121,
+    "reorder_point": 51,
+    "par_level": 106,
+    "avg_daily_units": 42.43,
+    "sold_last_24h": 48.0
+  },
+  {
+    "store_id": "STR05",
+    "item_id": "SKU060",
+    "on_hand": 354,
+    "reorder_point": 59,
+    "par_level": 122,
+    "avg_daily_units": 48.86,
+    "sold_last_24h": 57.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU001",
+    "on_hand": 710,
+    "reorder_point": 268,
+    "par_level": 558,
+    "avg_daily_units": 223.21,
+    "sold_last_24h": 232.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU002",
+    "on_hand": 1217,
+    "reorder_point": 193,
+    "par_level": 401,
+    "avg_daily_units": 160.57,
+    "sold_last_24h": 163.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU003",
+    "on_hand": 883,
+    "reorder_point": 136,
+    "par_level": 284,
+    "avg_daily_units": 113.5,
+    "sold_last_24h": 117.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU004",
+    "on_hand": 412,
+    "reorder_point": 89,
+    "par_level": 185,
+    "avg_daily_units": 73.93,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU005",
+    "on_hand": 183,
+    "reorder_point": 94,
+    "par_level": 195,
+    "avg_daily_units": 77.93,
+    "sold_last_24h": 77.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU006",
+    "on_hand": 121,
+    "reorder_point": 50,
+    "par_level": 104,
+    "avg_daily_units": 41.57,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU007",
+    "on_hand": 513,
+    "reorder_point": 73,
+    "par_level": 152,
+    "avg_daily_units": 60.71,
+    "sold_last_24h": 113.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU008",
+    "on_hand": 211,
+    "reorder_point": 82,
+    "par_level": 170,
+    "avg_daily_units": 67.93,
+    "sold_last_24h": 111.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU009",
+    "on_hand": 105,
+    "reorder_point": 60,
+    "par_level": 125,
+    "avg_daily_units": 49.86,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU010",
+    "on_hand": 20,
+    "reorder_point": 46,
+    "par_level": 96,
+    "avg_daily_units": 38.57,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU011",
+    "on_hand": 409,
+    "reorder_point": 198,
+    "par_level": 413,
+    "avg_daily_units": 165.36,
+    "sold_last_24h": 182.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU012",
+    "on_hand": 707,
+    "reorder_point": 126,
+    "par_level": 262,
+    "avg_daily_units": 104.93,
+    "sold_last_24h": 115.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU013",
+    "on_hand": 622,
+    "reorder_point": 114,
+    "par_level": 237,
+    "avg_daily_units": 94.79,
+    "sold_last_24h": 95.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU014",
+    "on_hand": 193,
+    "reorder_point": 163,
+    "par_level": 340,
+    "avg_daily_units": 135.93,
+    "sold_last_24h": 229.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU015",
+    "on_hand": 128,
+    "reorder_point": 47,
+    "par_level": 98,
+    "avg_daily_units": 39.07,
+    "sold_last_24h": 65.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU016",
+    "on_hand": 888,
+    "reorder_point": 135,
+    "par_level": 281,
+    "avg_daily_units": 112.21,
+    "sold_last_24h": 152.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU017",
+    "on_hand": 20,
+    "reorder_point": 88,
+    "par_level": 183,
+    "avg_daily_units": 73.07,
+    "sold_last_24h": 83.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU018",
+    "on_hand": 11,
+    "reorder_point": 73,
+    "par_level": 151,
+    "avg_daily_units": 60.43,
+    "sold_last_24h": 77.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU019",
+    "on_hand": 138,
+    "reorder_point": 54,
+    "par_level": 113,
+    "avg_daily_units": 45.14,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU020",
+    "on_hand": 641,
+    "reorder_point": 223,
+    "par_level": 464,
+    "avg_daily_units": 185.79,
+    "sold_last_24h": 219.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU021",
+    "on_hand": 191,
+    "reorder_point": 70,
+    "par_level": 146,
+    "avg_daily_units": 58.21,
+    "sold_last_24h": 48.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU022",
+    "on_hand": 14,
+    "reorder_point": 74,
+    "par_level": 154,
+    "avg_daily_units": 61.64,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU023",
+    "on_hand": 212,
+    "reorder_point": 74,
+    "par_level": 155,
+    "avg_daily_units": 61.93,
+    "sold_last_24h": 63.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU024",
+    "on_hand": 21,
+    "reorder_point": 77,
+    "par_level": 161,
+    "avg_daily_units": 64.5,
+    "sold_last_24h": 54.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU025",
+    "on_hand": 101,
+    "reorder_point": 95,
+    "par_level": 199,
+    "avg_daily_units": 79.43,
+    "sold_last_24h": 70.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU026",
+    "on_hand": 577,
+    "reorder_point": 196,
+    "par_level": 409,
+    "avg_daily_units": 163.43,
+    "sold_last_24h": 214.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU027",
+    "on_hand": 190,
+    "reorder_point": 126,
+    "par_level": 262,
+    "avg_daily_units": 104.79,
+    "sold_last_24h": 143.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU028",
+    "on_hand": 613,
+    "reorder_point": 116,
+    "par_level": 241,
+    "avg_daily_units": 96.5,
+    "sold_last_24h": 139.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU029",
+    "on_hand": 348,
+    "reorder_point": 67,
+    "par_level": 141,
+    "avg_daily_units": 56.21,
+    "sold_last_24h": 74.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU030",
+    "on_hand": 165,
+    "reorder_point": 89,
+    "par_level": 185,
+    "avg_daily_units": 74.0,
+    "sold_last_24h": 90.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU031",
+    "on_hand": 386,
+    "reorder_point": 132,
+    "par_level": 275,
+    "avg_daily_units": 110.14,
+    "sold_last_24h": 94.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU032",
+    "on_hand": 76,
+    "reorder_point": 168,
+    "par_level": 351,
+    "avg_daily_units": 140.29,
+    "sold_last_24h": 129.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU033",
+    "on_hand": 360,
+    "reorder_point": 141,
+    "par_level": 293,
+    "avg_daily_units": 117.36,
+    "sold_last_24h": 115.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU034",
+    "on_hand": 497,
+    "reorder_point": 157,
+    "par_level": 328,
+    "avg_daily_units": 131.0,
+    "sold_last_24h": 138.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU035",
+    "on_hand": 241,
+    "reorder_point": 128,
+    "par_level": 266,
+    "avg_daily_units": 106.5,
+    "sold_last_24h": 104.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU036",
+    "on_hand": 151,
+    "reorder_point": 233,
+    "par_level": 486,
+    "avg_daily_units": 194.43,
+    "sold_last_24h": 192.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU037",
+    "on_hand": 556,
+    "reorder_point": 89,
+    "par_level": 185,
+    "avg_daily_units": 74.0,
+    "sold_last_24h": 60.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU038",
+    "on_hand": 116,
+    "reorder_point": 63,
+    "par_level": 131,
+    "avg_daily_units": 52.36,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU039",
+    "on_hand": 412,
+    "reorder_point": 72,
+    "par_level": 151,
+    "avg_daily_units": 60.21,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU040",
+    "on_hand": 26,
+    "reorder_point": 46,
+    "par_level": 95,
+    "avg_daily_units": 38.0,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU041",
+    "on_hand": 10,
+    "reorder_point": 54,
+    "par_level": 113,
+    "avg_daily_units": 45.21,
+    "sold_last_24h": 56.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU042",
+    "on_hand": 11,
+    "reorder_point": 43,
+    "par_level": 89,
+    "avg_daily_units": 35.57,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU043",
+    "on_hand": 82,
+    "reorder_point": 47,
+    "par_level": 98,
+    "avg_daily_units": 39.36,
+    "sold_last_24h": 46.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU044",
+    "on_hand": 129,
+    "reorder_point": 42,
+    "par_level": 87,
+    "avg_daily_units": 34.93,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU045",
+    "on_hand": 96,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 36.86,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU046",
+    "on_hand": 158,
+    "reorder_point": 54,
+    "par_level": 112,
+    "avg_daily_units": 44.71,
+    "sold_last_24h": 39.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU047",
+    "on_hand": 30,
+    "reorder_point": 54,
+    "par_level": 112,
+    "avg_daily_units": 45.0,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU048",
+    "on_hand": 238,
+    "reorder_point": 41,
+    "par_level": 86,
+    "avg_daily_units": 34.29,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU049",
+    "on_hand": 129,
+    "reorder_point": 57,
+    "par_level": 118,
+    "avg_daily_units": 47.21,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU050",
+    "on_hand": 64,
+    "reorder_point": 39,
+    "par_level": 81,
+    "avg_daily_units": 32.36,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU051",
+    "on_hand": 49,
+    "reorder_point": 91,
+    "par_level": 189,
+    "avg_daily_units": 75.5,
+    "sold_last_24h": 68.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU052",
+    "on_hand": 46,
+    "reorder_point": 60,
+    "par_level": 126,
+    "avg_daily_units": 50.36,
+    "sold_last_24h": 50.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU053",
+    "on_hand": 213,
+    "reorder_point": 96,
+    "par_level": 200,
+    "avg_daily_units": 80.14,
+    "sold_last_24h": 81.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU054",
+    "on_hand": 123,
+    "reorder_point": 46,
+    "par_level": 95,
+    "avg_daily_units": 37.93,
+    "sold_last_24h": 39.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU055",
+    "on_hand": 105,
+    "reorder_point": 52,
+    "par_level": 108,
+    "avg_daily_units": 43.07,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU056",
+    "on_hand": 297,
+    "reorder_point": 48,
+    "par_level": 100,
+    "avg_daily_units": 40.0,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU057",
+    "on_hand": 297,
+    "reorder_point": 101,
+    "par_level": 210,
+    "avg_daily_units": 83.86,
+    "sold_last_24h": 89.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU058",
+    "on_hand": 142,
+    "reorder_point": 101,
+    "par_level": 211,
+    "avg_daily_units": 84.43,
+    "sold_last_24h": 89.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU059",
+    "on_hand": 73,
+    "reorder_point": 60,
+    "par_level": 125,
+    "avg_daily_units": 49.93,
+    "sold_last_24h": 48.0
+  },
+  {
+    "store_id": "STR06",
+    "item_id": "SKU060",
+    "on_hand": 196,
+    "reorder_point": 64,
+    "par_level": 133,
+    "avg_daily_units": 53.07,
+    "sold_last_24h": 49.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU001",
+    "on_hand": 361,
+    "reorder_point": 187,
+    "par_level": 389,
+    "avg_daily_units": 155.43,
+    "sold_last_24h": 174.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU002",
+    "on_hand": 48,
+    "reorder_point": 124,
+    "par_level": 258,
+    "avg_daily_units": 103.07,
+    "sold_last_24h": 119.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU003",
+    "on_hand": 43,
+    "reorder_point": 99,
+    "par_level": 206,
+    "avg_daily_units": 82.5,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU004",
+    "on_hand": 35,
+    "reorder_point": 79,
+    "par_level": 164,
+    "avg_daily_units": 65.5,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU005",
+    "on_hand": 122,
+    "reorder_point": 58,
+    "par_level": 120,
+    "avg_daily_units": 48.0,
+    "sold_last_24h": 49.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU006",
+    "on_hand": 35,
+    "reorder_point": 32,
+    "par_level": 66,
+    "avg_daily_units": 26.5,
+    "sold_last_24h": 46.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU007",
+    "on_hand": 22,
+    "reorder_point": 39,
+    "par_level": 82,
+    "avg_daily_units": 32.86,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU008",
+    "on_hand": 15,
+    "reorder_point": 46,
+    "par_level": 96,
+    "avg_daily_units": 38.57,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU009",
+    "on_hand": 20,
+    "reorder_point": 37,
+    "par_level": 78,
+    "avg_daily_units": 31.14,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU010",
+    "on_hand": 66,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.07,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU011",
+    "on_hand": 18,
+    "reorder_point": 117,
+    "par_level": 243,
+    "avg_daily_units": 97.29,
+    "sold_last_24h": 128.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU012",
+    "on_hand": 322,
+    "reorder_point": 74,
+    "par_level": 155,
+    "avg_daily_units": 61.86,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU013",
+    "on_hand": 121,
+    "reorder_point": 59,
+    "par_level": 122,
+    "avg_daily_units": 49.0,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU014",
+    "on_hand": 228,
+    "reorder_point": 118,
+    "par_level": 245,
+    "avg_daily_units": 98.0,
+    "sold_last_24h": 128.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU015",
+    "on_hand": 82,
+    "reorder_point": 29,
+    "par_level": 60,
+    "avg_daily_units": 24.14,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU016",
+    "on_hand": 140,
+    "reorder_point": 83,
+    "par_level": 172,
+    "avg_daily_units": 68.79,
+    "sold_last_24h": 65.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU017",
+    "on_hand": 26,
+    "reorder_point": 43,
+    "par_level": 90,
+    "avg_daily_units": 35.86,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU018",
+    "on_hand": 56,
+    "reorder_point": 37,
+    "par_level": 78,
+    "avg_daily_units": 31.21,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU019",
+    "on_hand": 85,
+    "reorder_point": 28,
+    "par_level": 59,
+    "avg_daily_units": 23.5,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU020",
+    "on_hand": 27,
+    "reorder_point": 105,
+    "par_level": 219,
+    "avg_daily_units": 87.79,
+    "sold_last_24h": 89.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU021",
+    "on_hand": 52,
+    "reorder_point": 39,
+    "par_level": 81,
+    "avg_daily_units": 32.5,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU022",
+    "on_hand": 8,
+    "reorder_point": 48,
+    "par_level": 99,
+    "avg_daily_units": 39.64,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU023",
+    "on_hand": 154,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.36,
+    "sold_last_24h": 28.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU024",
+    "on_hand": 23,
+    "reorder_point": 55,
+    "par_level": 114,
+    "avg_daily_units": 45.57,
+    "sold_last_24h": 57.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU025",
+    "on_hand": 35,
+    "reorder_point": 53,
+    "par_level": 111,
+    "avg_daily_units": 44.5,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU026",
+    "on_hand": 58,
+    "reorder_point": 90,
+    "par_level": 187,
+    "avg_daily_units": 74.79,
+    "sold_last_24h": 96.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU027",
+    "on_hand": 196,
+    "reorder_point": 69,
+    "par_level": 144,
+    "avg_daily_units": 57.5,
+    "sold_last_24h": 70.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU028",
+    "on_hand": 28,
+    "reorder_point": 79,
+    "par_level": 165,
+    "avg_daily_units": 66.0,
+    "sold_last_24h": 87.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU029",
+    "on_hand": 55,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.71,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU030",
+    "on_hand": 138,
+    "reorder_point": 48,
+    "par_level": 101,
+    "avg_daily_units": 40.29,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU031",
+    "on_hand": 298,
+    "reorder_point": 100,
+    "par_level": 208,
+    "avg_daily_units": 83.07,
+    "sold_last_24h": 83.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU032",
+    "on_hand": 208,
+    "reorder_point": 90,
+    "par_level": 188,
+    "avg_daily_units": 75.29,
+    "sold_last_24h": 63.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU033",
+    "on_hand": 550,
+    "reorder_point": 103,
+    "par_level": 215,
+    "avg_daily_units": 86.0,
+    "sold_last_24h": 90.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU034",
+    "on_hand": 155,
+    "reorder_point": 92,
+    "par_level": 191,
+    "avg_daily_units": 76.36,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU035",
+    "on_hand": 189,
+    "reorder_point": 82,
+    "par_level": 171,
+    "avg_daily_units": 68.36,
+    "sold_last_24h": 79.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU036",
+    "on_hand": 91,
+    "reorder_point": 157,
+    "par_level": 326,
+    "avg_daily_units": 130.43,
+    "sold_last_24h": 98.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU037",
+    "on_hand": 62,
+    "reorder_point": 53,
+    "par_level": 110,
+    "avg_daily_units": 44.07,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU038",
+    "on_hand": 8,
+    "reorder_point": 35,
+    "par_level": 72,
+    "avg_daily_units": 28.93,
+    "sold_last_24h": 19.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU039",
+    "on_hand": 8,
+    "reorder_point": 48,
+    "par_level": 101,
+    "avg_daily_units": 40.29,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU040",
+    "on_hand": 90,
+    "reorder_point": 35,
+    "par_level": 74,
+    "avg_daily_units": 29.57,
+    "sold_last_24h": 21.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU041",
+    "on_hand": 63,
+    "reorder_point": 37,
+    "par_level": 78,
+    "avg_daily_units": 31.07,
+    "sold_last_24h": 28.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU042",
+    "on_hand": 208,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.07,
+    "sold_last_24h": 17.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU043",
+    "on_hand": 14,
+    "reorder_point": 30,
+    "par_level": 62,
+    "avg_daily_units": 24.86,
+    "sold_last_24h": 21.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU044",
+    "on_hand": 28,
+    "reorder_point": 20,
+    "par_level": 43,
+    "avg_daily_units": 17.07,
+    "sold_last_24h": 20.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU045",
+    "on_hand": 79,
+    "reorder_point": 25,
+    "par_level": 52,
+    "avg_daily_units": 20.93,
+    "sold_last_24h": 18.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU046",
+    "on_hand": 5,
+    "reorder_point": 36,
+    "par_level": 76,
+    "avg_daily_units": 30.29,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU047",
+    "on_hand": 189,
+    "reorder_point": 32,
+    "par_level": 66,
+    "avg_daily_units": 26.57,
+    "sold_last_24h": 28.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU048",
+    "on_hand": 22,
+    "reorder_point": 29,
+    "par_level": 59,
+    "avg_daily_units": 23.79,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU049",
+    "on_hand": 179,
+    "reorder_point": 31,
+    "par_level": 64,
+    "avg_daily_units": 25.64,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU050",
+    "on_hand": 36,
+    "reorder_point": 23,
+    "par_level": 48,
+    "avg_daily_units": 19.0,
+    "sold_last_24h": 16.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU051",
+    "on_hand": 15,
+    "reorder_point": 52,
+    "par_level": 108,
+    "avg_daily_units": 43.0,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU052",
+    "on_hand": 92,
+    "reorder_point": 38,
+    "par_level": 79,
+    "avg_daily_units": 31.57,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU053",
+    "on_hand": 60,
+    "reorder_point": 58,
+    "par_level": 121,
+    "avg_daily_units": 48.29,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU054",
+    "on_hand": 45,
+    "reorder_point": 30,
+    "par_level": 63,
+    "avg_daily_units": 25.14,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU055",
+    "on_hand": 168,
+    "reorder_point": 33,
+    "par_level": 69,
+    "avg_daily_units": 27.79,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU056",
+    "on_hand": 56,
+    "reorder_point": 26,
+    "par_level": 53,
+    "avg_daily_units": 21.29,
+    "sold_last_24h": 37.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU057",
+    "on_hand": 127,
+    "reorder_point": 52,
+    "par_level": 107,
+    "avg_daily_units": 42.93,
+    "sold_last_24h": 46.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU058",
+    "on_hand": 117,
+    "reorder_point": 52,
+    "par_level": 109,
+    "avg_daily_units": 43.64,
+    "sold_last_24h": 36.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU059",
+    "on_hand": 143,
+    "reorder_point": 46,
+    "par_level": 95,
+    "avg_daily_units": 38.0,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR07",
+    "item_id": "SKU060",
+    "on_hand": 100,
+    "reorder_point": 47,
+    "par_level": 99,
+    "avg_daily_units": 39.5,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU001",
+    "on_hand": 94,
+    "reorder_point": 273,
+    "par_level": 569,
+    "avg_daily_units": 227.5,
+    "sold_last_24h": 236.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU002",
+    "on_hand": 303,
+    "reorder_point": 161,
+    "par_level": 335,
+    "avg_daily_units": 133.93,
+    "sold_last_24h": 176.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU003",
+    "on_hand": 47,
+    "reorder_point": 127,
+    "par_level": 264,
+    "avg_daily_units": 105.64,
+    "sold_last_24h": 91.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU004",
+    "on_hand": 216,
+    "reorder_point": 87,
+    "par_level": 182,
+    "avg_daily_units": 72.71,
+    "sold_last_24h": 69.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU005",
+    "on_hand": 59,
+    "reorder_point": 74,
+    "par_level": 154,
+    "avg_daily_units": 61.43,
+    "sold_last_24h": 47.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU006",
+    "on_hand": 24,
+    "reorder_point": 48,
+    "par_level": 101,
+    "avg_daily_units": 40.21,
+    "sold_last_24h": 60.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU007",
+    "on_hand": 422,
+    "reorder_point": 62,
+    "par_level": 129,
+    "avg_daily_units": 51.43,
+    "sold_last_24h": 80.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU008",
+    "on_hand": 35,
+    "reorder_point": 58,
+    "par_level": 121,
+    "avg_daily_units": 48.21,
+    "sold_last_24h": 65.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU009",
+    "on_hand": 155,
+    "reorder_point": 53,
+    "par_level": 111,
+    "avg_daily_units": 44.43,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU010",
+    "on_hand": 90,
+    "reorder_point": 43,
+    "par_level": 89,
+    "avg_daily_units": 35.43,
+    "sold_last_24h": 56.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU011",
+    "on_hand": 439,
+    "reorder_point": 170,
+    "par_level": 354,
+    "avg_daily_units": 141.64,
+    "sold_last_24h": 163.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU012",
+    "on_hand": 268,
+    "reorder_point": 120,
+    "par_level": 250,
+    "avg_daily_units": 99.93,
+    "sold_last_24h": 136.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU013",
+    "on_hand": 67,
+    "reorder_point": 86,
+    "par_level": 179,
+    "avg_daily_units": 71.79,
+    "sold_last_24h": 76.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU014",
+    "on_hand": 853,
+    "reorder_point": 131,
+    "par_level": 272,
+    "avg_daily_units": 108.86,
+    "sold_last_24h": 139.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU015",
+    "on_hand": 8,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 36.71,
+    "sold_last_24h": 58.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU016",
+    "on_hand": 148,
+    "reorder_point": 141,
+    "par_level": 294,
+    "avg_daily_units": 117.71,
+    "sold_last_24h": 143.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU017",
+    "on_hand": 379,
+    "reorder_point": 71,
+    "par_level": 147,
+    "avg_daily_units": 58.86,
+    "sold_last_24h": 54.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU018",
+    "on_hand": 183,
+    "reorder_point": 63,
+    "par_level": 131,
+    "avg_daily_units": 52.29,
+    "sold_last_24h": 70.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU019",
+    "on_hand": 69,
+    "reorder_point": 41,
+    "par_level": 85,
+    "avg_daily_units": 34.0,
+    "sold_last_24h": 46.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU020",
+    "on_hand": 366,
+    "reorder_point": 162,
+    "par_level": 337,
+    "avg_daily_units": 134.93,
+    "sold_last_24h": 164.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU021",
+    "on_hand": 168,
+    "reorder_point": 73,
+    "par_level": 152,
+    "avg_daily_units": 60.93,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU022",
+    "on_hand": 354,
+    "reorder_point": 63,
+    "par_level": 131,
+    "avg_daily_units": 52.43,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU023",
+    "on_hand": 32,
+    "reorder_point": 57,
+    "par_level": 119,
+    "avg_daily_units": 47.57,
+    "sold_last_24h": 47.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU024",
+    "on_hand": 97,
+    "reorder_point": 76,
+    "par_level": 158,
+    "avg_daily_units": 63.0,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU025",
+    "on_hand": 66,
+    "reorder_point": 96,
+    "par_level": 200,
+    "avg_daily_units": 80.14,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU026",
+    "on_hand": 495,
+    "reorder_point": 161,
+    "par_level": 336,
+    "avg_daily_units": 134.5,
+    "sold_last_24h": 198.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU027",
+    "on_hand": 42,
+    "reorder_point": 93,
+    "par_level": 193,
+    "avg_daily_units": 77.36,
+    "sold_last_24h": 87.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU028",
+    "on_hand": 296,
+    "reorder_point": 102,
+    "par_level": 212,
+    "avg_daily_units": 84.93,
+    "sold_last_24h": 129.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU029",
+    "on_hand": 69,
+    "reorder_point": 48,
+    "par_level": 101,
+    "avg_daily_units": 40.21,
+    "sold_last_24h": 61.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU030",
+    "on_hand": 46,
+    "reorder_point": 74,
+    "par_level": 154,
+    "avg_daily_units": 61.79,
+    "sold_last_24h": 81.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU031",
+    "on_hand": 231,
+    "reorder_point": 148,
+    "par_level": 308,
+    "avg_daily_units": 123.29,
+    "sold_last_24h": 107.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU032",
+    "on_hand": 40,
+    "reorder_point": 156,
+    "par_level": 324,
+    "avg_daily_units": 129.79,
+    "sold_last_24h": 95.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU033",
+    "on_hand": 870,
+    "reorder_point": 142,
+    "par_level": 296,
+    "avg_daily_units": 118.29,
+    "sold_last_24h": 117.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU034",
+    "on_hand": 185,
+    "reorder_point": 149,
+    "par_level": 310,
+    "avg_daily_units": 124.14,
+    "sold_last_24h": 111.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU035",
+    "on_hand": 182,
+    "reorder_point": 111,
+    "par_level": 232,
+    "avg_daily_units": 92.79,
+    "sold_last_24h": 89.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU036",
+    "on_hand": 541,
+    "reorder_point": 186,
+    "par_level": 388,
+    "avg_daily_units": 155.36,
+    "sold_last_24h": 138.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU037",
+    "on_hand": 519,
+    "reorder_point": 74,
+    "par_level": 154,
+    "avg_daily_units": 61.43,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU038",
+    "on_hand": 378,
+    "reorder_point": 54,
+    "par_level": 113,
+    "avg_daily_units": 45.29,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU039",
+    "on_hand": 12,
+    "reorder_point": 72,
+    "par_level": 150,
+    "avg_daily_units": 60.14,
+    "sold_last_24h": 66.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU040",
+    "on_hand": 104,
+    "reorder_point": 47,
+    "par_level": 98,
+    "avg_daily_units": 39.29,
+    "sold_last_24h": 39.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU041",
+    "on_hand": 20,
+    "reorder_point": 56,
+    "par_level": 117,
+    "avg_daily_units": 46.64,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU042",
+    "on_hand": 90,
+    "reorder_point": 41,
+    "par_level": 86,
+    "avg_daily_units": 34.36,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU043",
+    "on_hand": 22,
+    "reorder_point": 42,
+    "par_level": 88,
+    "avg_daily_units": 35.0,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU044",
+    "on_hand": 31,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.57,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU045",
+    "on_hand": 77,
+    "reorder_point": 30,
+    "par_level": 62,
+    "avg_daily_units": 24.71,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU046",
+    "on_hand": 92,
+    "reorder_point": 51,
+    "par_level": 106,
+    "avg_daily_units": 42.36,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU047",
+    "on_hand": 154,
+    "reorder_point": 58,
+    "par_level": 121,
+    "avg_daily_units": 48.43,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU048",
+    "on_hand": 59,
+    "reorder_point": 41,
+    "par_level": 85,
+    "avg_daily_units": 33.86,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU049",
+    "on_hand": 213,
+    "reorder_point": 46,
+    "par_level": 95,
+    "avg_daily_units": 38.07,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU050",
+    "on_hand": 148,
+    "reorder_point": 32,
+    "par_level": 67,
+    "avg_daily_units": 26.71,
+    "sold_last_24h": 22.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU051",
+    "on_hand": 264,
+    "reorder_point": 93,
+    "par_level": 194,
+    "avg_daily_units": 77.5,
+    "sold_last_24h": 105.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU052",
+    "on_hand": 34,
+    "reorder_point": 59,
+    "par_level": 123,
+    "avg_daily_units": 49.14,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU053",
+    "on_hand": 140,
+    "reorder_point": 92,
+    "par_level": 191,
+    "avg_daily_units": 76.29,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU054",
+    "on_hand": 133,
+    "reorder_point": 47,
+    "par_level": 98,
+    "avg_daily_units": 39.0,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU055",
+    "on_hand": 236,
+    "reorder_point": 45,
+    "par_level": 93,
+    "avg_daily_units": 37.29,
+    "sold_last_24h": 59.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU056",
+    "on_hand": 62,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.43,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU057",
+    "on_hand": 33,
+    "reorder_point": 70,
+    "par_level": 145,
+    "avg_daily_units": 57.93,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU058",
+    "on_hand": 539,
+    "reorder_point": 80,
+    "par_level": 166,
+    "avg_daily_units": 66.29,
+    "sold_last_24h": 81.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU059",
+    "on_hand": 145,
+    "reorder_point": 68,
+    "par_level": 143,
+    "avg_daily_units": 57.07,
+    "sold_last_24h": 78.0
+  },
+  {
+    "store_id": "STR08",
+    "item_id": "SKU060",
+    "on_hand": 139,
+    "reorder_point": 65,
+    "par_level": 135,
+    "avg_daily_units": 54.0,
+    "sold_last_24h": 71.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU001",
+    "on_hand": 315,
+    "reorder_point": 162,
+    "par_level": 338,
+    "avg_daily_units": 135.21,
+    "sold_last_24h": 161.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU002",
+    "on_hand": 52,
+    "reorder_point": 111,
+    "par_level": 232,
+    "avg_daily_units": 92.64,
+    "sold_last_24h": 98.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU003",
+    "on_hand": 441,
+    "reorder_point": 78,
+    "par_level": 162,
+    "avg_daily_units": 64.93,
+    "sold_last_24h": 88.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU004",
+    "on_hand": 307,
+    "reorder_point": 64,
+    "par_level": 134,
+    "avg_daily_units": 53.43,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU005",
+    "on_hand": 66,
+    "reorder_point": 46,
+    "par_level": 95,
+    "avg_daily_units": 37.93,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU006",
+    "on_hand": 26,
+    "reorder_point": 25,
+    "par_level": 51,
+    "avg_daily_units": 20.5,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU007",
+    "on_hand": 25,
+    "reorder_point": 31,
+    "par_level": 65,
+    "avg_daily_units": 26.14,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU008",
+    "on_hand": 84,
+    "reorder_point": 36,
+    "par_level": 76,
+    "avg_daily_units": 30.21,
+    "sold_last_24h": 47.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU009",
+    "on_hand": 55,
+    "reorder_point": 29,
+    "par_level": 61,
+    "avg_daily_units": 24.36,
+    "sold_last_24h": 41.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU010",
+    "on_hand": 40,
+    "reorder_point": 29,
+    "par_level": 60,
+    "avg_daily_units": 23.93,
+    "sold_last_24h": 22.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU011",
+    "on_hand": 738,
+    "reorder_point": 112,
+    "par_level": 234,
+    "avg_daily_units": 93.43,
+    "sold_last_24h": 107.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU012",
+    "on_hand": 165,
+    "reorder_point": 82,
+    "par_level": 171,
+    "avg_daily_units": 68.36,
+    "sold_last_24h": 69.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU013",
+    "on_hand": 42,
+    "reorder_point": 54,
+    "par_level": 112,
+    "avg_daily_units": 44.71,
+    "sold_last_24h": 59.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU014",
+    "on_hand": 96,
+    "reorder_point": 87,
+    "par_level": 181,
+    "avg_daily_units": 72.29,
+    "sold_last_24h": 82.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU015",
+    "on_hand": 62,
+    "reorder_point": 23,
+    "par_level": 47,
+    "avg_daily_units": 18.93,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU016",
+    "on_hand": 279,
+    "reorder_point": 106,
+    "par_level": 221,
+    "avg_daily_units": 88.5,
+    "sold_last_24h": 94.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU017",
+    "on_hand": 73,
+    "reorder_point": 50,
+    "par_level": 104,
+    "avg_daily_units": 41.64,
+    "sold_last_24h": 62.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU018",
+    "on_hand": 213,
+    "reorder_point": 38,
+    "par_level": 80,
+    "avg_daily_units": 32.07,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU019",
+    "on_hand": 30,
+    "reorder_point": 30,
+    "par_level": 63,
+    "avg_daily_units": 25.29,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU020",
+    "on_hand": 512,
+    "reorder_point": 100,
+    "par_level": 209,
+    "avg_daily_units": 83.5,
+    "sold_last_24h": 94.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU021",
+    "on_hand": 9,
+    "reorder_point": 37,
+    "par_level": 76,
+    "avg_daily_units": 30.57,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU022",
+    "on_hand": 21,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 37.0,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU023",
+    "on_hand": 62,
+    "reorder_point": 33,
+    "par_level": 70,
+    "avg_daily_units": 27.86,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU024",
+    "on_hand": 205,
+    "reorder_point": 39,
+    "par_level": 82,
+    "avg_daily_units": 32.86,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU025",
+    "on_hand": 97,
+    "reorder_point": 49,
+    "par_level": 101,
+    "avg_daily_units": 40.43,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU026",
+    "on_hand": 257,
+    "reorder_point": 112,
+    "par_level": 233,
+    "avg_daily_units": 93.21,
+    "sold_last_24h": 114.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU027",
+    "on_hand": 206,
+    "reorder_point": 67,
+    "par_level": 140,
+    "avg_daily_units": 56.14,
+    "sold_last_24h": 78.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU028",
+    "on_hand": 74,
+    "reorder_point": 54,
+    "par_level": 112,
+    "avg_daily_units": 44.64,
+    "sold_last_24h": 63.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU029",
+    "on_hand": 102,
+    "reorder_point": 36,
+    "par_level": 75,
+    "avg_daily_units": 30.14,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU030",
+    "on_hand": 12,
+    "reorder_point": 48,
+    "par_level": 99,
+    "avg_daily_units": 39.79,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU031",
+    "on_hand": 625,
+    "reorder_point": 98,
+    "par_level": 204,
+    "avg_daily_units": 81.43,
+    "sold_last_24h": 67.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU032",
+    "on_hand": 562,
+    "reorder_point": 97,
+    "par_level": 202,
+    "avg_daily_units": 80.79,
+    "sold_last_24h": 77.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU033",
+    "on_hand": 136,
+    "reorder_point": 82,
+    "par_level": 171,
+    "avg_daily_units": 68.5,
+    "sold_last_24h": 51.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU034",
+    "on_hand": 406,
+    "reorder_point": 76,
+    "par_level": 158,
+    "avg_daily_units": 63.29,
+    "sold_last_24h": 64.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU035",
+    "on_hand": 136,
+    "reorder_point": 72,
+    "par_level": 151,
+    "avg_daily_units": 60.29,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU036",
+    "on_hand": 269,
+    "reorder_point": 105,
+    "par_level": 219,
+    "avg_daily_units": 87.64,
+    "sold_last_24h": 70.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU037",
+    "on_hand": 137,
+    "reorder_point": 46,
+    "par_level": 96,
+    "avg_daily_units": 38.43,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU038",
+    "on_hand": 84,
+    "reorder_point": 35,
+    "par_level": 72,
+    "avg_daily_units": 29.0,
+    "sold_last_24h": 16.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU039",
+    "on_hand": 80,
+    "reorder_point": 43,
+    "par_level": 89,
+    "avg_daily_units": 35.57,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU040",
+    "on_hand": 32,
+    "reorder_point": 25,
+    "par_level": 52,
+    "avg_daily_units": 20.86,
+    "sold_last_24h": 18.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU041",
+    "on_hand": 9,
+    "reorder_point": 30,
+    "par_level": 62,
+    "avg_daily_units": 24.64,
+    "sold_last_24h": 26.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU042",
+    "on_hand": 52,
+    "reorder_point": 21,
+    "par_level": 44,
+    "avg_daily_units": 17.64,
+    "sold_last_24h": 24.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU043",
+    "on_hand": 5,
+    "reorder_point": 24,
+    "par_level": 50,
+    "avg_daily_units": 20.14,
+    "sold_last_24h": 19.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU044",
+    "on_hand": 15,
+    "reorder_point": 21,
+    "par_level": 43,
+    "avg_daily_units": 17.29,
+    "sold_last_24h": 13.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU045",
+    "on_hand": 98,
+    "reorder_point": 19,
+    "par_level": 41,
+    "avg_daily_units": 16.21,
+    "sold_last_24h": 15.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU046",
+    "on_hand": 31,
+    "reorder_point": 24,
+    "par_level": 51,
+    "avg_daily_units": 20.21,
+    "sold_last_24h": 15.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU047",
+    "on_hand": 46,
+    "reorder_point": 35,
+    "par_level": 73,
+    "avg_daily_units": 29.36,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU048",
+    "on_hand": 60,
+    "reorder_point": 24,
+    "par_level": 51,
+    "avg_daily_units": 20.29,
+    "sold_last_24h": 22.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU049",
+    "on_hand": 136,
+    "reorder_point": 28,
+    "par_level": 58,
+    "avg_daily_units": 23.21,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU050",
+    "on_hand": 61,
+    "reorder_point": 24,
+    "par_level": 50,
+    "avg_daily_units": 20.14,
+    "sold_last_24h": 17.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU051",
+    "on_hand": 358,
+    "reorder_point": 60,
+    "par_level": 124,
+    "avg_daily_units": 49.64,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU052",
+    "on_hand": 82,
+    "reorder_point": 35,
+    "par_level": 72,
+    "avg_daily_units": 28.93,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU053",
+    "on_hand": 169,
+    "reorder_point": 54,
+    "par_level": 113,
+    "avg_daily_units": 45.14,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU054",
+    "on_hand": 61,
+    "reorder_point": 25,
+    "par_level": 51,
+    "avg_daily_units": 20.43,
+    "sold_last_24h": 17.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU055",
+    "on_hand": 8,
+    "reorder_point": 33,
+    "par_level": 69,
+    "avg_daily_units": 27.71,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU056",
+    "on_hand": 197,
+    "reorder_point": 33,
+    "par_level": 68,
+    "avg_daily_units": 27.36,
+    "sold_last_24h": 21.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU057",
+    "on_hand": 199,
+    "reorder_point": 66,
+    "par_level": 137,
+    "avg_daily_units": 54.64,
+    "sold_last_24h": 78.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU058",
+    "on_hand": 287,
+    "reorder_point": 55,
+    "par_level": 115,
+    "avg_daily_units": 45.86,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU059",
+    "on_hand": 82,
+    "reorder_point": 40,
+    "par_level": 83,
+    "avg_daily_units": 33.14,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR09",
+    "item_id": "SKU060",
+    "on_hand": 78,
+    "reorder_point": 45,
+    "par_level": 94,
+    "avg_daily_units": 37.5,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU001",
+    "on_hand": 126,
+    "reorder_point": 161,
+    "par_level": 336,
+    "avg_daily_units": 134.43,
+    "sold_last_24h": 128.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU002",
+    "on_hand": 759,
+    "reorder_point": 114,
+    "par_level": 238,
+    "avg_daily_units": 95.07,
+    "sold_last_24h": 112.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU003",
+    "on_hand": 532,
+    "reorder_point": 83,
+    "par_level": 174,
+    "avg_daily_units": 69.43,
+    "sold_last_24h": 82.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU004",
+    "on_hand": 170,
+    "reorder_point": 64,
+    "par_level": 133,
+    "avg_daily_units": 53.36,
+    "sold_last_24h": 53.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU005",
+    "on_hand": 124,
+    "reorder_point": 62,
+    "par_level": 130,
+    "avg_daily_units": 52.07,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU006",
+    "on_hand": 21,
+    "reorder_point": 31,
+    "par_level": 64,
+    "avg_daily_units": 25.5,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU007",
+    "on_hand": 69,
+    "reorder_point": 44,
+    "par_level": 92,
+    "avg_daily_units": 36.93,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU008",
+    "on_hand": 80,
+    "reorder_point": 42,
+    "par_level": 88,
+    "avg_daily_units": 35.14,
+    "sold_last_24h": 52.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU009",
+    "on_hand": 31,
+    "reorder_point": 42,
+    "par_level": 88,
+    "avg_daily_units": 35.0,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU010",
+    "on_hand": 148,
+    "reorder_point": 31,
+    "par_level": 64,
+    "avg_daily_units": 25.71,
+    "sold_last_24h": 24.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU011",
+    "on_hand": 27,
+    "reorder_point": 125,
+    "par_level": 259,
+    "avg_daily_units": 103.79,
+    "sold_last_24h": 137.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU012",
+    "on_hand": 239,
+    "reorder_point": 85,
+    "par_level": 177,
+    "avg_daily_units": 70.79,
+    "sold_last_24h": 95.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU013",
+    "on_hand": 38,
+    "reorder_point": 52,
+    "par_level": 109,
+    "avg_daily_units": 43.43,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU014",
+    "on_hand": 60,
+    "reorder_point": 105,
+    "par_level": 218,
+    "avg_daily_units": 87.14,
+    "sold_last_24h": 137.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU015",
+    "on_hand": 138,
+    "reorder_point": 28,
+    "par_level": 59,
+    "avg_daily_units": 23.64,
+    "sold_last_24h": 21.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU016",
+    "on_hand": 57,
+    "reorder_point": 98,
+    "par_level": 204,
+    "avg_daily_units": 81.43,
+    "sold_last_24h": 80.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU017",
+    "on_hand": 180,
+    "reorder_point": 59,
+    "par_level": 124,
+    "avg_daily_units": 49.57,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU018",
+    "on_hand": 170,
+    "reorder_point": 38,
+    "par_level": 78,
+    "avg_daily_units": 31.36,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU019",
+    "on_hand": 17,
+    "reorder_point": 24,
+    "par_level": 49,
+    "avg_daily_units": 19.64,
+    "sold_last_24h": 20.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU020",
+    "on_hand": 386,
+    "reorder_point": 132,
+    "par_level": 276,
+    "avg_daily_units": 110.21,
+    "sold_last_24h": 143.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU021",
+    "on_hand": 53,
+    "reorder_point": 43,
+    "par_level": 89,
+    "avg_daily_units": 35.43,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU022",
+    "on_hand": 76,
+    "reorder_point": 55,
+    "par_level": 115,
+    "avg_daily_units": 45.93,
+    "sold_last_24h": 34.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU023",
+    "on_hand": 100,
+    "reorder_point": 46,
+    "par_level": 95,
+    "avg_daily_units": 37.93,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU024",
+    "on_hand": 124,
+    "reorder_point": 50,
+    "par_level": 104,
+    "avg_daily_units": 41.64,
+    "sold_last_24h": 33.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU025",
+    "on_hand": 185,
+    "reorder_point": 59,
+    "par_level": 122,
+    "avg_daily_units": 49.0,
+    "sold_last_24h": 59.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU026",
+    "on_hand": 646,
+    "reorder_point": 112,
+    "par_level": 234,
+    "avg_daily_units": 93.5,
+    "sold_last_24h": 127.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU027",
+    "on_hand": 28,
+    "reorder_point": 85,
+    "par_level": 176,
+    "avg_daily_units": 70.5,
+    "sold_last_24h": 102.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU028",
+    "on_hand": 322,
+    "reorder_point": 62,
+    "par_level": 129,
+    "avg_daily_units": 51.57,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU029",
+    "on_hand": 76,
+    "reorder_point": 39,
+    "par_level": 82,
+    "avg_daily_units": 32.86,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU030",
+    "on_hand": 14,
+    "reorder_point": 47,
+    "par_level": 97,
+    "avg_daily_units": 38.93,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU031",
+    "on_hand": 210,
+    "reorder_point": 78,
+    "par_level": 162,
+    "avg_daily_units": 64.64,
+    "sold_last_24h": 67.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU032",
+    "on_hand": 297,
+    "reorder_point": 107,
+    "par_level": 223,
+    "avg_daily_units": 89.07,
+    "sold_last_24h": 85.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU033",
+    "on_hand": 146,
+    "reorder_point": 86,
+    "par_level": 179,
+    "avg_daily_units": 71.5,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU034",
+    "on_hand": 247,
+    "reorder_point": 90,
+    "par_level": 188,
+    "avg_daily_units": 75.29,
+    "sold_last_24h": 75.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU035",
+    "on_hand": 236,
+    "reorder_point": 80,
+    "par_level": 168,
+    "avg_daily_units": 67.0,
+    "sold_last_24h": 71.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU036",
+    "on_hand": 118,
+    "reorder_point": 154,
+    "par_level": 320,
+    "avg_daily_units": 127.93,
+    "sold_last_24h": 103.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU037",
+    "on_hand": 9,
+    "reorder_point": 55,
+    "par_level": 116,
+    "avg_daily_units": 46.21,
+    "sold_last_24h": 44.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU038",
+    "on_hand": 45,
+    "reorder_point": 39,
+    "par_level": 81,
+    "avg_daily_units": 32.36,
+    "sold_last_24h": 38.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU039",
+    "on_hand": 5,
+    "reorder_point": 41,
+    "par_level": 86,
+    "avg_daily_units": 34.57,
+    "sold_last_24h": 29.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU040",
+    "on_hand": 106,
+    "reorder_point": 40,
+    "par_level": 82,
+    "avg_daily_units": 32.93,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU041",
+    "on_hand": 12,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.71,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU042",
+    "on_hand": 42,
+    "reorder_point": 31,
+    "par_level": 64,
+    "avg_daily_units": 25.64,
+    "sold_last_24h": 22.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU043",
+    "on_hand": 20,
+    "reorder_point": 26,
+    "par_level": 54,
+    "avg_daily_units": 21.43,
+    "sold_last_24h": 22.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU044",
+    "on_hand": 51,
+    "reorder_point": 24,
+    "par_level": 49,
+    "avg_daily_units": 19.71,
+    "sold_last_24h": 16.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU045",
+    "on_hand": 25,
+    "reorder_point": 21,
+    "par_level": 44,
+    "avg_daily_units": 17.57,
+    "sold_last_24h": 7.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU046",
+    "on_hand": 78,
+    "reorder_point": 30,
+    "par_level": 63,
+    "avg_daily_units": 25.14,
+    "sold_last_24h": 23.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU047",
+    "on_hand": 91,
+    "reorder_point": 35,
+    "par_level": 72,
+    "avg_daily_units": 28.93,
+    "sold_last_24h": 25.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU048",
+    "on_hand": 66,
+    "reorder_point": 25,
+    "par_level": 53,
+    "avg_daily_units": 21.07,
+    "sold_last_24h": 27.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU049",
+    "on_hand": 46,
+    "reorder_point": 26,
+    "par_level": 54,
+    "avg_daily_units": 21.5,
+    "sold_last_24h": 12.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU050",
+    "on_hand": 12,
+    "reorder_point": 24,
+    "par_level": 50,
+    "avg_daily_units": 19.93,
+    "sold_last_24h": 16.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU051",
+    "on_hand": 83,
+    "reorder_point": 66,
+    "par_level": 137,
+    "avg_daily_units": 54.71,
+    "sold_last_24h": 45.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU052",
+    "on_hand": 8,
+    "reorder_point": 43,
+    "par_level": 90,
+    "avg_daily_units": 36.14,
+    "sold_last_24h": 40.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU053",
+    "on_hand": 40,
+    "reorder_point": 54,
+    "par_level": 113,
+    "avg_daily_units": 45.21,
+    "sold_last_24h": 35.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU054",
+    "on_hand": 89,
+    "reorder_point": 28,
+    "par_level": 59,
+    "avg_daily_units": 23.57,
+    "sold_last_24h": 28.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU055",
+    "on_hand": 21,
+    "reorder_point": 30,
+    "par_level": 63,
+    "avg_daily_units": 25.21,
+    "sold_last_24h": 32.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU056",
+    "on_hand": 58,
+    "reorder_point": 31,
+    "par_level": 65,
+    "avg_daily_units": 26.0,
+    "sold_last_24h": 30.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU057",
+    "on_hand": 476,
+    "reorder_point": 68,
+    "par_level": 141,
+    "avg_daily_units": 56.5,
+    "sold_last_24h": 55.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU058",
+    "on_hand": 239,
+    "reorder_point": 49,
+    "par_level": 102,
+    "avg_daily_units": 40.93,
+    "sold_last_24h": 43.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU059",
+    "on_hand": 27,
+    "reorder_point": 40,
+    "par_level": 84,
+    "avg_daily_units": 33.43,
+    "sold_last_24h": 31.0
+  },
+  {
+    "store_id": "STR10",
+    "item_id": "SKU060",
+    "on_hand": 128,
+    "reorder_point": 49,
+    "par_level": 103,
+    "avg_daily_units": 41.14,
+    "sold_last_24h": 60.0
+  }
+]

@@ -1,0 +1,326 @@
+{
+  "is_synthetic": true,
+  "generated_at": "2026-12-25 05:16:23 UTC",
+  "training_seconds": 288.91,
+  "dataset": {
+    "n_stores": 10,
+    "n_items": 60,
+    "n_hours_per_series": 13152,
+    "total_rows": 7891200,
+    "start_date": "2025-06-25 00:00:00",
+    "end_date": "2026-12-24 23:00:00"
+  },
+  "split": {
+    "method": "time_based_holdout",
+    "test_days": 60,
+    "train_start": "2025-07-02 00:00:00",
+    "train_end": "2026-10-25 23:00:00",
+    "train_rows_available": 6926400,
+    "train_rows_used": 1400000,
+    "test_start": "2026-10-26 00:00:00",
+    "test_end": "2026-12-24 23:00:00",
+    "test_rows": 864000
+  },
+  "overall": {
+    "naive_baseline": {
+      "wape_pct": 65.66,
+      "mape_pct": 79.81,
+      "mape_n": 558554,
+      "mape_threshold": 1.0,
+      "mae": 1.6742,
+      "rmse": 2.7567
+    },
+    "xgboost_point": {
+      "wape_pct": 48.66,
+      "mape_pct": 56.27,
+      "mape_n": 558554,
+      "mape_threshold": 1.0,
+      "mae": 1.2408,
+      "rmse": 1.9625
+    },
+    "xgboost_q50": {
+      "wape_pct": 50.08,
+      "mape_pct": 51.37,
+      "mape_n": 558554,
+      "mape_threshold": 1.0,
+      "mae": 1.277,
+      "rmse": 2.1338
+    }
+  },
+  "festival_days": {
+    "n_rows": 144000,
+    "naive_baseline": {
+      "wape_pct": 62.74,
+      "mape_pct": 75.62,
+      "mape_n": 95540,
+      "mape_threshold": 1.0,
+      "mae": 1.7792,
+      "rmse": 2.9423
+    },
+    "xgboost_point": {
+      "wape_pct": 47.28,
+      "mape_pct": 57.95,
+      "mape_n": 95540,
+      "mape_threshold": 1.0,
+      "mae": 1.3408,
+      "rmse": 2.1216
+    }
+  },
+  "non_festival_days": {
+    "n_rows": 720000,
+    "naive_baseline": {
+      "wape_pct": 66.32,
+      "mape_pct": 80.68,
+      "mape_n": 463014,
+      "mape_threshold": 1.0,
+      "mae": 1.6532,
+      "rmse": 2.718
+    },
+    "xgboost_point": {
+      "wape_pct": 48.97,
+      "mape_pct": 55.92,
+      "mape_n": 463014,
+      "mape_threshold": 1.0,
+      "mae": 1.2208,
+      "rmse": 1.9291
+    }
+  },
+  "quantile_calibration": {
+    "coverage_all_pct": 86.75,
+    "coverage_nonzero_pct": 86.12,
+    "below_p10_pct": 5.87,
+    "above_p90_pct": 7.38,
+    "mean_interval_width": 4.272,
+    "pinball_p10": 0.2172,
+    "pinball_p50": 0.6385,
+    "pinball_p90": 0.3615
+  },
+  "by_category": [
+    {
+      "category": "dairy",
+      "n_rows": 72000,
+      "naive_wape_pct": 54.68,
+      "xgb_wape_pct": 40.18,
+      "naive_mape_pct": 74.85,
+      "xgb_mape_pct": 55.85
+    },
+    {
+      "category": "fresh_produce",
+      "n_rows": 72000,
+      "naive_wape_pct": 56.89,
+      "xgb_wape_pct": 41.81,
+      "naive_mape_pct": 77.39,
+      "xgb_mape_pct": 58.35
+    },
+    {
+      "category": "snacks",
+      "n_rows": 72000,
+      "naive_wape_pct": 60.7,
+      "xgb_wape_pct": 43.63,
+      "naive_mape_pct": 79.46,
+      "xgb_mape_pct": 57.78
+    },
+    {
+      "category": "beverages",
+      "n_rows": 72000,
+      "naive_wape_pct": 61.96,
+      "xgb_wape_pct": 46.52,
+      "naive_mape_pct": 77.91,
+      "xgb_mape_pct": 57.5
+    },
+    {
+      "category": "instant_food",
+      "n_rows": 72000,
+      "naive_wape_pct": 64.22,
+      "xgb_wape_pct": 48.12,
+      "naive_mape_pct": 78.62,
+      "xgb_mape_pct": 55.93
+    },
+    {
+      "category": "bakery",
+      "n_rows": 72000,
+      "naive_wape_pct": 64.11,
+      "xgb_wape_pct": 48.42,
+      "naive_mape_pct": 78.34,
+      "xgb_mape_pct": 57.77
+    },
+    {
+      "category": "staples",
+      "n_rows": 72000,
+      "naive_wape_pct": 70.15,
+      "xgb_wape_pct": 52.09,
+      "naive_mape_pct": 82.91,
+      "xgb_mape_pct": 58.7
+    },
+    {
+      "category": "personal_care",
+      "n_rows": 72000,
+      "naive_wape_pct": 72.08,
+      "xgb_wape_pct": 54.19,
+      "naive_mape_pct": 80.13,
+      "xgb_mape_pct": 55.91
+    },
+    {
+      "category": "ice_cream",
+      "n_rows": 72000,
+      "naive_wape_pct": 71.36,
+      "xgb_wape_pct": 54.26,
+      "naive_mape_pct": 81.36,
+      "xgb_mape_pct": 58.93
+    },
+    {
+      "category": "sweets",
+      "n_rows": 72000,
+      "naive_wape_pct": 80.52,
+      "xgb_wape_pct": 58.01,
+      "naive_mape_pct": 83.45,
+      "xgb_mape_pct": 53.76
+    },
+    {
+      "category": "household",
+      "n_rows": 72000,
+      "naive_wape_pct": 84.43,
+      "xgb_wape_pct": 64.11,
+      "naive_mape_pct": 80.49,
+      "xgb_mape_pct": 51.45
+    },
+    {
+      "category": "puja",
+      "n_rows": 72000,
+      "naive_wape_pct": 90.73,
+      "xgb_wape_pct": 65.89,
+      "naive_mape_pct": 84.92,
+      "xgb_mape_pct": 51.54
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "lag_24",
+      "importance": 0.2421
+    },
+    {
+      "feature": "lag_168",
+      "importance": 0.2087
+    },
+    {
+      "feature": "rolling_mean_24",
+      "importance": 0.1215
+    },
+    {
+      "feature": "lag_48",
+      "importance": 0.1066
+    },
+    {
+      "feature": "rolling_mean_168",
+      "importance": 0.0729
+    },
+    {
+      "feature": "lag_1",
+      "importance": 0.0429
+    },
+    {
+      "feature": "rolling_std_24",
+      "importance": 0.0339
+    },
+    {
+      "feature": "hour",
+      "importance": 0.0205
+    },
+    {
+      "feature": "hour_sin",
+      "importance": 0.0178
+    },
+    {
+      "feature": "hour_cos",
+      "importance": 0.0175
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.0162
+    },
+    {
+      "feature": "is_promo",
+      "importance": 0.0162
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.0114
+    },
+    {
+      "feature": "perishability_score",
+      "importance": 0.0099
+    },
+    {
+      "feature": "dow_sin",
+      "importance": 0.0071
+    },
+    {
+      "feature": "item_idx",
+      "importance": 0.0067
+    },
+    {
+      "feature": "price_inr",
+      "importance": 0.0064
+    },
+    {
+      "feature": "festival_category_lift",
+      "importance": 0.0061
+    },
+    {
+      "feature": "category_idx",
+      "importance": 0.0057
+    },
+    {
+      "feature": "is_dark_store",
+      "importance": 0.005
+    },
+    {
+      "feature": "is_rain",
+      "importance": 0.0039
+    },
+    {
+      "feature": "rain_mm",
+      "importance": 0.0035
+    },
+    {
+      "feature": "dow_cos",
+      "importance": 0.0033
+    },
+    {
+      "feature": "is_salary_day",
+      "importance": 0.0031
+    },
+    {
+      "feature": "festival_intensity",
+      "importance": 0.0021
+    },
+    {
+      "feature": "store_idx",
+      "importance": 0.002
+    },
+    {
+      "feature": "day_of_month",
+      "importance": 0.0019
+    },
+    {
+      "feature": "temperature_c",
+      "importance": 0.0018
+    },
+    {
+      "feature": "month",
+      "importance": 0.0017
+    },
+    {
+      "feature": "is_festival",
+      "importance": 0.0017
+    }
+  ],
+  "model_sizes_mb": {
+    "xgb_point.json": 1.56,
+    "xgb_q10.json": 0.76,
+    "xgb_q50.json": 0.76,
+    "xgb_q90.json": 0.76,
+    "serving_snapshot.parquet": 0.21,
+    "model_meta.joblib": 0.0
+  }
+}

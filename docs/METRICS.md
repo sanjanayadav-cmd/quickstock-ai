@@ -84,3 +84,20 @@
 | `xgb_q50.json` | 0.76 MB |
 | `xgb_q90.json` | 0.76 MB |
 | `serving_snapshot.parquet` | 0.21 MB |
+
+## 7. Gut vs AI Backtest (Held-Out 59 Days, 35,400 Store-Item-Days)
+
+- **Period:** `2026-10-27` → `2026-12-24` (includes **Diwali 2026**, `10` festival days)
+- **Gut rule:** Trailing 7-day average daily demand; flat +30% on festival days across every item.
+- **AI rule:** XGBoost P10–P90 quantile forecast scaled by each SKU's Newsvendor critical ratio CR = Cu/(Cu+Co).
+
+| Metric | Gut Rule | QuickStock AI | Change |
+| --- | ---: | ---: | ---: |
+| Waste % (overall) | 11.44% | **15.48%** | +4.04 pts |
+| Stockout % (overall) | 7.35% | **6.17%** | -1.18 pts |
+| Spoilage + Stockout Cost (INR) | ₹6,478,358 | **₹3,407,911** | **₹3,070,447 saved (47.4%)** |
+| Festival Days Waste % | 21.03% | **12.92%** | -8.11 pts |
+| Festival Days Stockout % | 3.23% | **7.37%** | +4.14 pts |
+| Festival Days Cost (INR) | ₹1,401,712 | **₹740,151** | **₹661,561 saved (47.2%)** |
+
+- **Projected annualized savings (10 stores at measured daily rate):** **₹18,995,135 / year** (*SYNTHETIC data*)

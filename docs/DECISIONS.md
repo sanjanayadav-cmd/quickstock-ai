@@ -33,3 +33,18 @@ All autonomous defaults chosen while building **QuickStock AI** are recorded her
 
 ## ADR-008: Channel-Agnostic Copilot (Planned for Milestone 4)
 - **Decision:** Design a `MessagingProvider` interface with `WebChatProvider` (in-app voice + text) as primary. Optional `WhatsAppProvider` (Twilio sandbox) and `TelegramProvider` remain OFF by default behind env flags (`ENABLE_WHATSAPP_CHANNEL=false`, `ENABLE_TELEGRAM_CHANNEL=false`). The product works 100% with WebChat alone.
+
+## ADR-009: Auth & Password Hashing (Milestone 2)
+- **Decision:** Use `PyJWT` (HS256) with role-based claims (`ADMIN`, `MANAGER`, `DEMO`) and direct `bcrypt` hashing (avoiding `passlib` due to Python 3.13 / bcrypt 4+ incompatibilities). Provide one-click `POST /auth/demo` issuing a `DEMO` (read-friendly Demo Manager) token pre-loaded with synthetic data so recruiters never hit a signup wall.
+- **Database:** SQLAlchemy 2.0 ORM supporting SQLite locally (`sqlite:///./quickstock.db`) and Neon PostgreSQL in production (`DATABASE_URL`).
+
+## ADR-010: Cost-Aware Restock Ranking (Newsvendor Critical Ratio)
+- **Decision:** Instead of blindly stocking the point forecast, compute each SKU's **critical ratio** `CR = Cu / (Cu + Co)`, where `Cu` is the stockout cost (lost margin + churn penalty) and `Co` is the overstock cost (unit cost × perishability spoilage risk + holding cost). Map `CR` directly onto the P10–P90 quantile forecast range — so highly perishable items (milk, 2-day shelf life) lean toward the conservative lower end, while high-margin shelf-stable items (chips, 120-day shelf life) lean toward the upper end. Rank the restock plan by expected financial risk (`INR at risk`).
+
+## ADR-011: Gut vs AI Backtest & Monte Carlo Simulation
+- **Decision:** Precompute the "Gut vs AI" backtest on the **real 60-day unseen test set** (`2026-10-26` → `2026-12-24`, `35,400` evaluated store-item-days after 1-day shift for trailing baseline, including Diwali 2026) comparing a typical owner rule (`trailing 7-day average`, flat `+30%` on festival days) against our XGBoost quantile Newsvendor rule. Cache the exact computed result in `backend/artifacts/gut_vs_ai_backtest.json` so production serves real numbers without requiring the raw 33 MB parquet in memory.
+- **Variance-pooled daily quantiles (caught by backtest!):** Simply summing 24 hourly P10 and P90 forecasts overstated daily spread by ~√24, causing 42.19% waste and −2.2% savings on the first real run. Switching to variance-pooled half-spreads with mild intra-day correlation (`rho=0.08`) achieved **90.53% daily empirical P10–P90 coverage** and cut total spoilage + stockout cost by **47.4% (₹3,070,447 saved over 59 days)**.
+- **Monte Carlo:** "Simulate Tomorrow 1,000 Times" samples 1,000 demand realizations from a fitted asymmetric distribution calibrated directly to each SKU's pooled `[P10, P50, P90]` XGBoost forecast quantiles (using two-piece split-normal sampling clipped at 0), returning stockout probability, expected waste, and expected profit across candidate stock levels.
+
+## ADR-012: Typed Copilot Tool Registry (Shared Single Source of Truth)
+- **Decision:** Wrap every Milestone 2 capability (`get_forecast`, `explain_forecast`, `get_inventory`, `get_alerts`, `create_restock_plan`, `run_what_if`, `run_monte_carlo`, `get_gut_vs_ai`) as a clean, typed Python function registered with a JSON Schema (OpenAI/Groq/Gemini function-calling compatible) in `backend/app/services/copilot_tools.py`. Milestone 4's LLM Copilot will call ONLY these tools and never invent numbers.

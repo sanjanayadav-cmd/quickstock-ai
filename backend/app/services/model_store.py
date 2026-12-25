@@ -23,6 +23,31 @@ from ml.features import FEATURE_COLUMNS
 from ml.generate_data import _build_festival_matrices, load_festivals
 
 
+def aggregate_quantile_bands(
+    p10_h: np.ndarray,
+    p50_h: np.ndarray,
+    p90_h: np.ndarray,
+    intra_day_corr: float = 0.08,
+) -> tuple[float, float, float]:
+    """Aggregate hourly [P10, P50, P90] quantiles into a realistic multi-hour total band.
+
+    Simply summing hourly P10 and P90 overstates daily uncertainty by ~sqrt(H) because
+    hourly noise partially cancels out. Pooling half-spreads with mild intra-day
+    correlation preserves honest ~80% coverage across a 24h window.
+    """
+    mid = float(np.sum(p50_h))
+    s_low = np.maximum(p50_h - p10_h, 0.0)
+    s_high = np.maximum(p90_h - p50_h, 0.0)
+    sum_low = float(np.sum(s_low))
+    sum_high = float(np.sum(s_high))
+    sq_low = float(np.sum(s_low * s_low))
+    sq_high = float(np.sum(s_high * s_high))
+    rho = float(min(max(intra_day_corr, 0.0), 1.0))
+    spread_low = math.sqrt(max(0.0, sq_low + rho * (sum_low * sum_low - sq_low)))
+    spread_high = math.sqrt(max(0.0, sq_high + rho * (sum_high * sum_high - sq_high)))
+    return max(0.0, mid - spread_low), mid, mid + spread_high
+
+
 class ModelStore:
     """Loads trained XGBoost artifacts and serves forecasts, explanations, inventory & alerts."""
 
@@ -267,9 +292,7 @@ class ModelStore:
             )
 
         total_pred = float(np.sum(pt))
-        total_p10 = float(np.sum(q10))
-        total_p50 = float(np.sum(q50))
-        total_p90 = float(np.sum(q90))
+        total_p10, total_p50, total_p90 = aggregate_quantile_bands(q10, q50, q90)
 
         # Cost-aware stock pick: perishables lean closer to P10–P50, shelf-stable closer to P90
         blend = max(0.15, min(0.88, 1.0 - item.perishability_score * 0.72))
@@ -422,14 +445,17 @@ class ModelStore:
         q10 = np.where(closed, 0.0, np.maximum(self.q10_model.predict(X), 0.0))
         q90 = np.where(closed, 0.0, np.maximum(self.q90_model.predict(X), q10))
 
-        # Reshape (60, 24) and sum across 24 hours
-        pt_24 = pt.reshape(len(ITEMS), 24).sum(axis=1)
-        q10_24 = q10.reshape(len(ITEMS), 24).sum(axis=1)
-        q90_24 = q90.reshape(len(ITEMS), 24).sum(axis=1)
-        return {
-            ITEMS[idx].item_id: (float(pt_24[idx]), float(q10_24[idx]), float(q90_24[idx]))
-            for idx in range(len(ITEMS))
-        }
+        # Reshape (60, 24) and aggregate with variance-pooled quantile bands
+        pt_mat = pt.reshape(len(ITEMS), 24)
+        q10_mat = q10.reshape(len(ITEMS), 24)
+        q50_mat = np.maximum(self.q50_model.predict(X), q10).reshape(len(ITEMS), 24)
+        q50_mat = np.where(closed.reshape(len(ITEMS), 24), 0.0, q50_mat)
+        q90_mat = np.maximum(q90.reshape(len(ITEMS), 24), q50_mat)
+        out: dict[str, tuple[float, float, float]] = {}
+        for idx in range(len(ITEMS)):
+            dp10, _dp50, dp90 = aggregate_quantile_bands(q10_mat[idx], q50_mat[idx], q90_mat[idx])
+            out[ITEMS[idx].item_id] = (float(np.sum(pt_mat[idx])), dp10, dp90)
+        return out
 
     def get_inventory(self, store_id: str) -> dict[str, Any]:
         self.load()

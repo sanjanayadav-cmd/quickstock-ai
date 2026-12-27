@@ -1,0 +1,38 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: quickstock-backend
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: production
+      ALLOWED_ORIGINS: http://localhost:3000
+      DATABASE_URL: sqlite:///./quickstock.db
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-change-me-in-production-secret}
+      LLM_PROVIDER: ${LLM_PROVIDER:-groq}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      ENABLE_WHATSAPP_CHANNEL: "false"
+      ENABLE_TELEGRAM_CHANNEL: "false"
+    volumes:
+      - backend_data:/app/data_persist
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8000
+    container_name: quickstock-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend_data:

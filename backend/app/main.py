@@ -5,7 +5,7 @@ from __future__ import annotations
 from contextlib import asynccontextmanager
 from typing import Any, AsyncGenerator
 
-from fastapi import Depends, FastAPI, File, HTTPException, Query, UploadFile
+from fastapi import Depends, FastAPI, File, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
@@ -22,7 +22,13 @@ from app.schemas import (
 )
 from app.security import get_current_user, require_roles
 from app.services.backtest import load_cached_backtest
+from app.services.copilot_service import (
+    build_morning_briefing,
+    check_rate_limit,
+    handle_copilot_chat,
+)
 from app.services.copilot_tools import execute_tool, export_tool_schemas
+from app.services.messaging import WebChatProvider, get_channel_status
 from app.services.csv_forecaster import forecast_from_csv_bytes
 from app.services.model_store import ModelStore
 from app.services.monte_carlo import run_monte_carlo
@@ -87,6 +93,12 @@ class MonteCarloRequest(BaseModel):
 class ToolExecuteRequest(BaseModel):
     name: str
     arguments: dict[str, Any] = Field(default_factory=dict)
+
+
+class CopilotChatRequest(BaseModel):
+    message: str = Field(min_length=1, max_length=600)
+    store_id: str = "STR01"
+    language: str = Field(default="en", pattern="^(en|hi|te)$")
 
 
 @app.get("/health", response_model=HealthResponse, tags=["system"])
@@ -317,4 +329,45 @@ def admin_only_status(user: User = Depends(require_roles(UserRole.ADMIN))) -> di
         "admin_email": user.email,
         "models_loaded": model_store.models_loaded,
         "role": user.role,
+    }
+
+
+# --- Milestone 4: Kirana Copilot Endpoints ---
+
+@app.post("/copilot/chat", tags=["copilot"])
+def copilot_chat(payload: CopilotChatRequest, request: Request) -> dict[str, Any]:
+    client_ip = request.client.host if request.client else "anon"
+    allowed, _ = check_rate_limit(client_ip)
+    if not allowed:
+        raise HTTPException(
+            status_code=429,
+            detail=f"Rate limit exceeded ({settings.copilot_rate_limit_per_min} questions/min). Please wait a moment.",
+        )
+    try:
+        raw_reply = handle_copilot_chat(
+            model_store=model_store,
+            message=payload.message,
+            store_id=payload.store_id,
+            language=payload.language,
+            client_key=client_ip,
+        )
+        return WebChatProvider().format_reply(raw_reply)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+
+@app.get("/copilot/briefing", tags=["copilot"])
+def copilot_morning_briefing(store_id: str = Query(default="STR01")) -> dict[str, Any]:
+    try:
+        return build_morning_briefing(model_store=model_store, store_id=store_id)
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+
+@app.get("/copilot/channels", tags=["copilot"])
+def copilot_channels() -> dict[str, Any]:
+    return {
+        "primary_channel": "webchat",
+        "channels": get_channel_status(),
+        "note": "WhatsApp and Telegram are optional adapters kept OFF by default via env flags.",
     }

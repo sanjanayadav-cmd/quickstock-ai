@@ -5,7 +5,20 @@
 **Explainable demand forecasting & smart inventory for small retailers, kirana stores, and dark stores in India — with a multilingual AI copilot.**
 
 *"Big companies have forecasting teams. Small shops have nothing. QuickStock tells a shopkeeper what to stock tomorrow, with a range instead of one number, explains WHY in plain language, and talks to them in their own language."*
+## 🚀 Live Demo
 
+**[Open QuickStock AI](https://quickstock-ai-amber.vercel.app)**
+
+Explore the live application featuring:
+- AI-powered retail demand forecasting
+- Inventory insights and restock recommendations
+- What-if demand simulation
+- Explainable ML predictions
+- AI Copilot for inventory questions
+
+**Tech Stack:** Next.js, React, FastAPI, Python, XGBoost, PostgreSQL, Docker.
+
+**Note:** The demo currently uses synthetic retail data for demonstration and evaluation.
 [![CI](https://github.com/sanjanayadav-cmd/quickstock-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/sanjanayadav-cmd/quickstock-ai/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-violet.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](backend/requirements.txt)

@@ -92,17 +92,17 @@ export function CommandPalette() {
               })}
             </Command.Group>
 
-            <Command.Group heading="Copilot (Milestone 4)" className="px-1 py-1 text-[11px] font-medium text-muted-foreground">
+            <Command.Group heading="Copilot" className="px-1 py-1 text-[11px] font-medium text-muted-foreground">
               <Command.Item
                 value="Kirana Copilot voice AI assistant"
-                onSelect={() => go("/dashboard?copilot=soon")}
+                onSelect={() => go("/copilot")}
                 className="flex cursor-pointer items-center justify-between rounded-xl px-3 py-2.5 text-sm text-foreground aria-selected:bg-violet-500/15"
               >
                 <span className="flex items-center gap-2.5">
                   <Sparkles className="h-4 w-4 text-violet-400" />
                   Kirana Copilot (Voice + EN/HI/TE)
                 </span>
-                <span className="text-[11px] text-muted-foreground">Next milestone</span>
+                <span className="text-[11px] text-cyan-400">Open full screen</span>
               </Command.Item>
             </Command.Group>
 

@@ -15,6 +15,7 @@ const LINKS = [
   { href: "/explain", label: "Explain" },
   { href: "/what-if", label: "What-If" },
   { href: "/gut-vs-ai", label: "Gut vs AI" },
+  { href: "/copilot", label: "Copilot" },
   { href: "/about", label: "About" },
 ];
 

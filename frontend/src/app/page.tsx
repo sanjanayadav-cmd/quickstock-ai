@@ -90,8 +90,8 @@ const FEATURES = [
   {
     icon: MessageSquareText,
     title: "Multilingual Kirana Copilot",
-    desc: "Tool-using AI assistant in English, Hindi, and Telugu that never invents numbers (Milestone 4).",
-    href: "/dashboard?copilot=soon",
+    desc: "Tool-using AI assistant in English, Hindi, and Telugu that never invents numbers.",
+    href: "/copilot",
     accent: "text-rose-400 bg-rose-500/15",
   },
 ];
@@ -152,7 +152,7 @@ export default function LandingPage() {
               {loading ? "Launching..." : "Try Live Demo"}
               <ArrowRight className="h-4 w-4" />
             </Button>
-            <Link href="/gut-vs-ai">
+            <Link href="/copilot">
               <Button size="lg" variant="secondary" className="w-full sm:w-auto">
                 <MessageSquareText className="h-4 w-4 text-cyan-400" />
                 Talk to the Copilot

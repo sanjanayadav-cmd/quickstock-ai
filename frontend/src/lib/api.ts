@@ -418,4 +418,59 @@ export const api = {
       body: form,
     });
   },
+  copilotChat: (payload: { message: string; store_id: string; language: "en" | "hi" | "te" }) =>
+    request<CopilotChatResponse>("/copilot/chat", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
+  copilotBriefing: (storeId: string) =>
+    request<MorningBriefingResponse>(`/copilot/briefing?store_id=${storeId}`),
 };
+
+export interface CopilotCard {
+  type: "forecast_chart" | "shap_panel" | "risk_meter" | "restock_table" | "what_if_card" | "gut_vs_ai_card";
+  data: Record<string, unknown>;
+}
+
+export interface CopilotAction {
+  id: string;
+  label: string;
+  store_id?: string;
+  item_id?: string;
+}
+
+export interface CopilotChatResponse {
+  channel: string;
+  reply: string;
+  language: "en" | "hi" | "te";
+  provider: string;
+  based_on: string[];
+  cards: CopilotCard[];
+  actions: CopilotAction[];
+  guardrail_triggered: boolean;
+  data_label: string;
+}
+
+export interface MorningBriefingResponse {
+  date: string;
+  store_id: string;
+  store_name: string;
+  city: string;
+  weather: { source: string; temp_max_c: number; rain_mm: number; rain_prob_pct: number };
+  festival_active: boolean;
+  festival_name: string | null;
+  festival_effect: string;
+  top_5_restock: Array<{
+    item_id: string;
+    item_name: string;
+    unit: string;
+    on_hand: number;
+    range: string;
+    order_qty: number;
+    priority: string;
+  }>;
+  items_to_skip: Array<{ item_id: string; item_name: string; on_hand: number; waste_risk_inr: number }>;
+  risk_warning: string;
+  based_on: string[];
+  data_label: string;
+}

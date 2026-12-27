@@ -3,6 +3,7 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 import { Toaster } from "sonner";
 import { CommandPalette } from "./command-palette";
+import { KiranaCopilotPanel } from "./kirana-copilot";
 import { ServerWakeupBanner } from "./server-wakeup";
 import { getStoredUser, type AuthSession } from "@/lib/api";
 
@@ -63,6 +64,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
     >
       {children}
       <ServerWakeupBanner />
+      <KiranaCopilotPanel />
       <CommandPalette />
       <Toaster theme={theme} position="bottom-right" richColors />
     </AppContext.Provider>

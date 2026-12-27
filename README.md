@@ -163,16 +163,7 @@ docker compose up --build
 
 ---
 
-## Documentation
 
-- [`docs/DEPLOY.md`](docs/DEPLOY.md) — Step-by-step Neon + Render + Vercel + UptimeRobot deployment guide & phone checklist
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — System design, DB schema, API surface, security & guardrails
-- [`docs/HOW_IT_WORKS.md`](docs/HOW_IT_WORKS.md) — Quantiles, variance pooling, Newsvendor, SHAP, Monte Carlo & Copilot in simple words
-- [`docs/METRICS.md`](docs/METRICS.md) — Exact real evaluation output
-- [`docs/DECISIONS.md`](docs/DECISIONS.md) — Architecture Decision Records (ADR-001 to ADR-013)
-- [`docs/INTERVIEW_QA.md`](docs/INTERVIEW_QA.md) — 50 project-specific interview questions & crisp answers
-- [`docs/LAUNCH.md`](docs/LAUNCH.md) — LinkedIn post, 60-second demo script, resume bullets & 2-minute pitch
-- [`CONTRIBUTING.md`](CONTRIBUTING.md) — How to contribute
 
 ### Suggested GitHub Topics
 `demand-forecasting` `xgboost` `shap` `explainable-ai` `inventory-optimization` `fastapi` `nextjs` `retail-tech` `india` `ai-copilot` `quantile-regression` `monte-carlo` `newsvendor` `full-stack` `portfolio-project`

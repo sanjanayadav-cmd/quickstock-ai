@@ -7,7 +7,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.db import User, UserRole, get_db, seed_default_users
+from app.db import User, UserRole, get_db, increment_usage_counter, seed_default_users
 from app.security import create_access_token, get_current_user, hash_password, verify_password
 
 router = APIRouter(prefix="/auth", tags=["auth"])
@@ -71,6 +71,7 @@ def demo_login(db: Session = Depends(get_db)) -> TokenResponse:
     user = db.scalar(select(User).where(User.email == "demo@quickstock.ai"))
     if user is None:
         raise HTTPException(status_code=500, detail="Demo account could not be initialized.")
+    increment_usage_counter(db, "demo_logins")
     return _issue_token_response(user)
 
 

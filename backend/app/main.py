@@ -5,13 +5,27 @@ from __future__ import annotations
 from contextlib import asynccontextmanager
 from typing import Any, AsyncGenerator
 
+from datetime import datetime, timezone
 from fastapi import Depends, FastAPI, File, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.config import settings
-from app.db import SessionLocal, User, UserRole, get_db, init_db, seed_default_users
+from app.db import (
+    OrderEvent,
+    SessionLocal,
+    User,
+    UserRole,
+    get_db,
+    get_usage_counters,
+    increment_usage_counter,
+    init_db,
+    seed_default_users,
+)
+from app.middleware import RequestLoggingAndRateLimitMiddleware, configure_structured_logging
 from app.routers.auth import router as auth_router
 from app.schemas import (
     AlertsResponse,
@@ -42,9 +56,18 @@ model_store = ModelStore()
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI) -> AsyncGenerator[None, None]:
+    configure_structured_logging(settings.log_level)
     init_db()
     with SessionLocal() as db:
         seed_default_users(db)
+        # Seed initial order events on first start so the live feed is never empty
+        existing_orders = db.scalar(select(func.count(OrderEvent.id))) or 0
+        if existing_orders == 0:
+            try:
+                model_store.load()
+                simulate_orders(db=db, model_store=model_store, store_id="STR01", count=6, seed=42)
+            except FileNotFoundError:
+                pass
     try:
         model_store.load()
     except FileNotFoundError:
@@ -69,6 +92,19 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.add_middleware(RequestLoggingAndRateLimitMiddleware, max_requests_per_min=180)
+
+
+@app.exception_handler(Exception)
+async def global_exception_handler(request: Request, exc: Exception) -> JSONResponse:
+    req_id = request.headers.get("X-Request-ID", "unknown")
+    return JSONResponse(
+        status_code=500,
+        content={
+            "detail": "An unexpected server error occurred. Please try again shortly.",
+            "request_id": req_id,
+        },
+    )
 
 app.include_router(auth_router)
 
@@ -117,6 +153,36 @@ def health() -> HealthResponse:
         naive_wape_pct=naive_wape,
         xgboost_wape_pct=xgb_wape,
     )
+
+
+@app.get("/keep-alive", tags=["system"])
+def keep_alive() -> dict[str, Any]:
+    """Lightweight endpoint for uptime pingers (e.g., UptimeRobot) to prevent cold starts."""
+    return {
+        "ok": True,
+        "service": settings.app_name,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    }
+
+
+@app.get("/stats", tags=["system"])
+def get_public_stats(db: Session = Depends(get_db)) -> dict[str, Any]:
+    """Privacy-friendly aggregate usage counters with zero personal data."""
+    counters = get_usage_counters(db)
+    return {
+        "privacy": "Aggregate counts only — no IPs, emails, cookies, or personal data stored.",
+        "counters": counters,
+        "data_label": "REAL_APP_USAGE",
+    }
+
+
+@app.post("/stats/track", tags=["system"])
+def track_usage_event(
+    event: str = Query(..., pattern="^(visits|demo_logins|copilot_questions|csv_uploads)$"),
+    db: Session = Depends(get_db),
+) -> dict[str, Any]:
+    new_val = increment_usage_counter(db, event)
+    return {"event": event, "count": new_val}
 
 
 @app.get("/meta/catalog", tags=["system"])
@@ -291,12 +357,15 @@ def get_gut_vs_ai() -> dict[str, Any]:
 async def upload_and_forecast(
     file: UploadFile = File(...),
     horizon_days: int = Query(default=7, ge=1, le=30),
+    db: Session = Depends(get_db),
 ) -> dict[str, Any]:
     if not file.filename or not file.filename.lower().endswith(".csv"):
         raise HTTPException(status_code=400, detail="Please upload a .csv file.")
     raw = await file.read()
     try:
-        return forecast_from_csv_bytes(raw_bytes=raw, filename=file.filename, horizon_days=horizon_days)
+        res = forecast_from_csv_bytes(raw_bytes=raw, filename=file.filename, horizon_days=horizon_days)
+        increment_usage_counter(db, "csv_uploads")
+        return res
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
 
@@ -335,7 +404,11 @@ def admin_only_status(user: User = Depends(require_roles(UserRole.ADMIN))) -> di
 # --- Milestone 4: Kirana Copilot Endpoints ---
 
 @app.post("/copilot/chat", tags=["copilot"])
-def copilot_chat(payload: CopilotChatRequest, request: Request) -> dict[str, Any]:
+def copilot_chat(
+    payload: CopilotChatRequest,
+    request: Request,
+    db: Session = Depends(get_db),
+) -> dict[str, Any]:
     client_ip = request.client.host if request.client else "anon"
     allowed, _ = check_rate_limit(client_ip)
     if not allowed:
@@ -351,6 +424,7 @@ def copilot_chat(payload: CopilotChatRequest, request: Request) -> dict[str, Any
             language=payload.language,
             client_key=client_ip,
         )
+        increment_usage_counter(db, "copilot_questions")
         return WebChatProvider().format_reply(raw_reply)
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc

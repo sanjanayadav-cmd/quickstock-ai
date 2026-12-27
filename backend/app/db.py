@@ -52,6 +52,45 @@ class OrderEvent(Base):
     )
 
 
+class UsageCounter(Base):
+    """Privacy-friendly aggregate counters (ZERO personal data, IPs, emails, or cookies)."""
+
+    __tablename__ = "usage_counters"
+
+    metric_name: Mapped[str] = mapped_column(String(40), primary_key=True)
+    count: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=lambda: datetime.now(timezone.utc), nullable=False
+    )
+
+
+def increment_usage_counter(db: Session, metric_name: str, amount: int = 1) -> int:
+    allowed = {"visits", "demo_logins", "copilot_questions", "csv_uploads"}
+    if metric_name not in allowed:
+        raise ValueError(f"Unsupported metric: {metric_name}")
+    row = db.get(UsageCounter, metric_name)
+    if row is None:
+        row = UsageCounter(
+            metric_name=metric_name,
+            count=max(0, amount),
+            updated_at=datetime.now(timezone.utc),
+        )
+        db.add(row)
+    else:
+        row.count += max(0, amount)
+        row.updated_at = datetime.now(timezone.utc)
+    db.commit()
+    return row.count
+
+
+def get_usage_counters(db: Session) -> dict[str, int]:
+    defaults = {"visits": 0, "demo_logins": 0, "copilot_questions": 0, "csv_uploads": 0}
+    rows = db.scalars(select(UsageCounter)).all()
+    for r in rows:
+        defaults[r.metric_name] = int(r.count)
+    return defaults
+
+
 def _normalize_db_url(url: str) -> str:
     # Neon / Render sometimes provide postgres:// which SQLAlchemy 2.x expects as postgresql://
     if url.startswith("postgres://"):

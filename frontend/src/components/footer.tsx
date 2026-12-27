@@ -26,6 +26,9 @@ export function Footer() {
             <Link href="/about" className="text-muted-foreground hover:text-foreground transition-colors">
               About &amp; Limitations
             </Link>
+            <Link href="/stats" className="text-muted-foreground hover:text-foreground transition-colors">
+              Live Stats
+            </Link>
             <Link href="/gut-vs-ai" className="text-muted-foreground hover:text-foreground transition-colors">
               Gut vs AI
             </Link>

@@ -425,6 +425,13 @@ export const api = {
     }),
   copilotBriefing: (storeId: string) =>
     request<MorningBriefingResponse>(`/copilot/briefing?store_id=${storeId}`),
+  stats: () =>
+    request<{
+      privacy: string;
+      counters: { visits: number; demo_logins: number; copilot_questions: number; csv_uploads: number };
+      data_label: string;
+    }>("/stats"),
+  trackVisit: () => request<{ event: string; count: number }>("/stats/track?event=visits", { method: "POST" }),
 };
 
 export interface CopilotCard {

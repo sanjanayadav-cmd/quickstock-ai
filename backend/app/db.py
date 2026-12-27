@@ -98,9 +98,12 @@ def _normalize_db_url(url: str) -> str:
 
         default_db = (Path(__file__).resolve().parents[1] / "quickstock.db").as_posix()
         return f"sqlite:///{default_db}"
-    # Neon / Render sometimes provide postgres:// which SQLAlchemy 2.x expects as postgresql://
+    # Neon / Render sometimes provide postgres:// or plain postgresql://
+    # Normalize explicitly to postgresql+psycopg:// for psycopg v3 (SQLAlchemy 2.0 & 2.1 compatible)
     if cleaned.startswith("postgres://"):
-        return cleaned.replace("postgres://", "postgresql://", 1)
+        return cleaned.replace("postgres://", "postgresql+psycopg://", 1)
+    if cleaned.startswith("postgresql://"):
+        return cleaned.replace("postgresql://", "postgresql+psycopg://", 1)
     return cleaned
 
 

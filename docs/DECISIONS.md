@@ -31,8 +31,12 @@ All autonomous defaults chosen while building **QuickStock AI** are recorded her
 ## ADR-007: Git & Artifact Hygiene
 - **Decision:** Never commit `.env`, secrets, `node_modules`, raw multi-million-row datasets, or any file over 50MB. Trained model binaries under `backend/artifacts/` are checked for size before committing so they stay small and deployable.
 
-## ADR-008: Channel-Agnostic Copilot (Planned for Milestone 4)
-- **Decision:** Design a `MessagingProvider` interface with `WebChatProvider` (in-app voice + text) as primary. Optional `WhatsAppProvider` (Twilio sandbox) and `TelegramProvider` remain OFF by default behind env flags (`ENABLE_WHATSAPP_CHANNEL=false`, `ENABLE_TELEGRAM_CHANNEL=false`). The product works 100% with WebChat alone.
+## ADR-008: Channel-Agnostic Copilot (Milestone 4)
+- **Decision:** Design a `MessagingProvider` interface (`backend/app/services/messaging.py`) with `WebChatProvider` (in-app floating drawer + full-screen `/copilot` + voice orb) as the primary implementation. Optional `WhatsAppProvider` (Twilio sandbox) and `TelegramProvider` remain **OFF by default** behind env flags (`ENABLE_WHATSAPP_CHANNEL=false`, `ENABLE_TELEGRAM_CHANNEL=false`) because external messaging platforms can be blocked or restricted. The product works 100% with WebChat alone.
+
+## ADR-013: Zero-Hallucination LLM Provider & Deterministic Fallback
+- **Decision:** Put Groq (`llama-3.3-70b-versatile`) and Gemini (`gemini-2.0-flash`) free-tier function calling behind a clean `LLMProvider` interface (`backend/app/services/llm_provider.py`). When no API key is configured, an external API is down, or `LLM_DAILY_CALL_CAP` is reached, `DeterministicToolRouterProvider` seamlessly routes EN/HI/TE questions to the exact same 8 backend tools and renders grounded answers strictly from tool outputs.
+- **Guardrails:** 600-character input limit, per-IP sliding-window rate limit (15 req/min), regex + system-prompt injection defense, daily LLM call cap, and mandatory `based_on` tool attribution on every reply.
 
 ## ADR-009: Auth & Password Hashing (Milestone 2)
 - **Decision:** Use `PyJWT` (HS256) with role-based claims (`ADMIN`, `MANAGER`, `DEMO`) and direct `bcrypt` hashing (avoiding `passlib` due to Python 3.13 / bcrypt 4+ incompatibilities). Provide one-click `POST /auth/demo` issuing a `DEMO` (read-friendly Demo Manager) token pre-loaded with synthetic data so recruiters never hit a signup wall.

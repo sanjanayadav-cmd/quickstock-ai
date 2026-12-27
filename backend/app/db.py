@@ -92,10 +92,16 @@ def get_usage_counters(db: Session) -> dict[str, int]:
 
 
 def _normalize_db_url(url: str) -> str:
+    cleaned = (url or "").strip()
+    if not cleaned:
+        from pathlib import Path
+
+        default_db = (Path(__file__).resolve().parents[1] / "quickstock.db").as_posix()
+        return f"sqlite:///{default_db}"
     # Neon / Render sometimes provide postgres:// which SQLAlchemy 2.x expects as postgresql://
-    if url.startswith("postgres://"):
-        return url.replace("postgres://", "postgresql://", 1)
-    return url
+    if cleaned.startswith("postgres://"):
+        return cleaned.replace("postgres://", "postgresql://", 1)
+    return cleaned
 
 
 _db_url = _normalize_db_url(settings.database_url)

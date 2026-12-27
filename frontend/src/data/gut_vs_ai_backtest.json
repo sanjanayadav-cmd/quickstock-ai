@@ -1,0 +1,205 @@
+{
+  "is_synthetic": true,
+  "data_label": "SYNTHETIC",
+  "generated_at": "2026-12-25 16:52:20 UTC",
+  "period": {
+    "start_date": "2026-10-27",
+    "end_date": "2026-12-24",
+    "days_evaluated": 59,
+    "festival_days_count": 10,
+    "store_item_days": 35400,
+    "stores_count": 10,
+    "items_count": 60
+  },
+  "rules": {
+    "gut_rule": "Trailing 7-day average daily demand; flat +30% on festival days across every item.",
+    "ai_rule": "XGBoost P10\u2013P90 quantile forecast scaled by each SKU's Newsvendor critical ratio CR = Cu/(Cu+Co)."
+  },
+  "overall": {
+    "gut": {
+      "total_actual_units": 2169765.0,
+      "total_stocked_units": 2269939.0,
+      "waste_units": 259684.0,
+      "shortage_units": 159510.0,
+      "waste_pct": 11.44,
+      "stockout_pct": 7.35,
+      "stockout_event_rate_pct": 40.41,
+      "spoilage_cost_inr": 2197785.26,
+      "stockout_cost_inr": 4280572.5,
+      "total_error_cost_inr": 6478357.76,
+      "capital_tied_inr": 114000500.0
+    },
+    "ai": {
+      "total_actual_units": 2169765.0,
+      "total_stocked_units": 2408695.0,
+      "waste_units": 372867.0,
+      "shortage_units": 133937.0,
+      "waste_pct": 15.48,
+      "stockout_pct": 6.17,
+      "stockout_event_rate_pct": 22.31,
+      "spoilage_cost_inr": 1359246.57,
+      "stockout_cost_inr": 2048664.65,
+      "total_error_cost_inr": 3407911.22,
+      "capital_tied_inr": 128464536.0
+    },
+    "money_saved_inr": 3070446.54,
+    "money_saved_pct": 47.4,
+    "annualized_saved_10_stores_inr": 18995135.37,
+    "waste_delta_pct_pts": -4.04,
+    "stockout_delta_pct_pts": 1.18
+  },
+  "festival_days": {
+    "gut": {
+      "total_actual_units": 408377.0,
+      "total_stocked_units": 500409.0,
+      "waste_units": 105218.0,
+      "shortage_units": 13186.0,
+      "waste_pct": 21.03,
+      "stockout_pct": 3.23,
+      "stockout_event_rate_pct": 17.77,
+      "spoilage_cost_inr": 925291.24,
+      "stockout_cost_inr": 476420.75,
+      "total_error_cost_inr": 1401711.99,
+      "capital_tied_inr": 25565639.0
+    },
+    "ai": {
+      "total_actual_units": 408377.0,
+      "total_stocked_units": 434402.0,
+      "waste_units": 56132.0,
+      "shortage_units": 30107.0,
+      "waste_pct": 12.92,
+      "stockout_pct": 7.37,
+      "stockout_event_rate_pct": 27.82,
+      "spoilage_cost_inr": 185710.73,
+      "stockout_cost_inr": 554440.0,
+      "total_error_cost_inr": 740150.73,
+      "capital_tied_inr": 23654971.0
+    },
+    "money_saved_inr": 661561.26,
+    "money_saved_pct": 47.2,
+    "waste_delta_pct_pts": 8.11,
+    "stockout_delta_pct_pts": -4.14
+  },
+  "by_category": [
+    {
+      "category": "staples",
+      "gut_waste_pct": 12.43,
+      "ai_waste_pct": 20.35,
+      "gut_stockout_pct": 7.54,
+      "ai_stockout_pct": 0.55,
+      "gut_cost_inr": 532554.45,
+      "ai_cost_inr": 183525.76,
+      "money_saved_inr": 349028.69
+    },
+    {
+      "category": "sweets",
+      "gut_waste_pct": 12.92,
+      "ai_waste_pct": 19.39,
+      "gut_stockout_pct": 9.43,
+      "ai_stockout_pct": 3.0,
+      "gut_cost_inr": 1082887.34,
+      "ai_cost_inr": 741314.16,
+      "money_saved_inr": 341573.18
+    },
+    {
+      "category": "dairy",
+      "gut_waste_pct": 9.73,
+      "ai_waste_pct": 2.39,
+      "gut_stockout_pct": 5.43,
+      "ai_stockout_pct": 21.89,
+      "gut_cost_inr": 1134602.82,
+      "ai_cost_inr": 803328.36,
+      "money_saved_inr": 331274.46
+    },
+    {
+      "category": "snacks",
+      "gut_waste_pct": 11.15,
+      "ai_waste_pct": 14.35,
+      "gut_stockout_pct": 7.55,
+      "ai_stockout_pct": 2.98,
+      "gut_cost_inr": 478170.15,
+      "ai_cost_inr": 194255.82,
+      "money_saved_inr": 283914.33
+    },
+    {
+      "category": "household",
+      "gut_waste_pct": 12.85,
+      "ai_waste_pct": 28.7,
+      "gut_stockout_pct": 7.96,
+      "ai_stockout_pct": 0.25,
+      "gut_cost_inr": 391673.91,
+      "ai_cost_inr": 111726.51,
+      "money_saved_inr": 279947.4
+    },
+    {
+      "category": "ice_cream",
+      "gut_waste_pct": 13.91,
+      "ai_waste_pct": 21.71,
+      "gut_stockout_pct": 10.14,
+      "ai_stockout_pct": 1.18,
+      "gut_cost_inr": 359177.84,
+      "ai_cost_inr": 81237.78,
+      "money_saved_inr": 277940.06
+    },
+    {
+      "category": "puja",
+      "gut_waste_pct": 14.58,
+      "ai_waste_pct": 30.9,
+      "gut_stockout_pct": 9.56,
+      "ai_stockout_pct": 0.87,
+      "gut_cost_inr": 372627.72,
+      "ai_cost_inr": 101635.44,
+      "money_saved_inr": 270992.28
+    },
+    {
+      "category": "beverages",
+      "gut_waste_pct": 10.69,
+      "ai_waste_pct": 15.57,
+      "gut_stockout_pct": 6.91,
+      "ai_stockout_pct": 2.05,
+      "gut_cost_inr": 409047.77,
+      "ai_cost_inr": 150121.5,
+      "money_saved_inr": 258926.27
+    },
+    {
+      "category": "fresh_produce",
+      "gut_waste_pct": 10.62,
+      "ai_waste_pct": 4.88,
+      "gut_stockout_pct": 6.25,
+      "ai_stockout_pct": 6.58,
+      "gut_cost_inr": 681893.02,
+      "ai_cost_inr": 444133.72,
+      "money_saved_inr": 237759.3
+    },
+    {
+      "category": "personal_care",
+      "gut_waste_pct": 11.48,
+      "ai_waste_pct": 22.16,
+      "gut_stockout_pct": 6.82,
+      "ai_stockout_pct": 0.35,
+      "gut_cost_inr": 254449.92,
+      "ai_cost_inr": 65758.98,
+      "money_saved_inr": 188690.94
+    },
+    {
+      "category": "instant_food",
+      "gut_waste_pct": 12.28,
+      "ai_waste_pct": 17.05,
+      "gut_stockout_pct": 7.95,
+      "ai_stockout_pct": 1.83,
+      "gut_cost_inr": 219447.62,
+      "ai_cost_inr": 68880.44,
+      "money_saved_inr": 150567.18
+    },
+    {
+      "category": "bakery",
+      "gut_waste_pct": 9.78,
+      "ai_waste_pct": 5.7,
+      "gut_stockout_pct": 7.11,
+      "ai_stockout_pct": 13.83,
+      "gut_cost_inr": 561825.2,
+      "ai_cost_inr": 461992.75,
+      "money_saved_inr": 99832.45
+    }
+  ]
+}
